@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+dev-dist/
+
+# Local environment secrets (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# Vercel local metadata
+.vercel/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Explicitly keep offline 3D models & Draco decoders tracked
+!public/models/*.glb
+!public/draco/*

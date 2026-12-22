@@ -1,0 +1,271 @@
+{
+  "fiscalYear": {
+    "en": "FY 2082/83 (2025/26)",
+    "ne": "आ.व. २०८२/८३",
+    "new": "आ.व. २०८२/८३"
+  },
+  "municipality": {
+    "en": "Kathmandu Metropolitan City (Sample Civic Open Data)",
+    "ne": "काठमाडौं महानगरपालिका (नमूना खुला बजेट डाटा)",
+    "new": "येँ महानगरपालिका (नमूना खुला बजेट डाटा)"
+  },
+  "wards": [
+    {
+      "id": "ward-10",
+      "label": {
+        "en": "Ward 10 — Baneshwor",
+        "ne": "वडा १० — बानेश्वर",
+        "new": "वडा १० — बानेश्वर"
+      }
+    },
+    {
+      "id": "ward-16",
+      "label": {
+        "en": "Ward 16 — Balaju",
+        "ne": "वडा १६ — बालाजु",
+        "new": "वडा १६ — बालाजु"
+      }
+    },
+    {
+      "id": "ward-3",
+      "label": {
+        "en": "Ward 3 — Maharajgunj",
+        "ne": "वडा ३ — महाराजगञ्ज",
+        "new": "वडा ३ — महाराजगञ्ज"
+      }
+    },
+    {
+      "id": "ward-22",
+      "label": {
+        "en": "Ward 22 — New Road",
+        "ne": "वडा २२ — न्यूरोड",
+        "new": "वडा २२ — न्हूसतक (न्यूरोड)"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "infrastructure",
+      "color": "#0F2B5B",
+      "label": {
+        "en": "Roads & Infrastructure",
+        "ne": "सडक र पूर्वाधार",
+        "new": "सतक व पूर्वाधार"
+      }
+    },
+    {
+      "id": "water",
+      "color": "#0284C7",
+      "label": {
+        "en": "Water & Drainage",
+        "ne": "खानेपानी र ढल निकास",
+        "new": "त्वनेगु लः व ढल निकास"
+      }
+    },
+    {
+      "id": "education",
+      "color": "#D97706",
+      "label": {
+        "en": "Education & Schools",
+        "ne": "शिक्षा र विद्यालय",
+        "new": "शिक्षा व ब्वनेकुथि"
+      }
+    },
+    {
+      "id": "health",
+      "color": "#059669",
+      "label": {
+        "en": "Health & Nutrition",
+        "ne": "स्वास्थ्य र पोषण",
+        "new": "उसाँय् व पोषण"
+      }
+    },
+    {
+      "id": "digital",
+      "color": "#C8102E",
+      "label": {
+        "en": "Digital Governance",
+        "ne": "डिजिटल सुशासन",
+        "new": "डिजिटल सुशासन"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "wb-101",
+      "wardId": "ward-10",
+      "wardName": { "en": "Ward 10 — Baneshwor", "ne": "वडा १० — बानेश्वर", "new": "वडा १० — बानेश्वर" },
+      "categoryId": "infrastructure",
+      "categoryName": { "en": "Roads & Infrastructure", "ne": "सडक र पूर्वाधार", "new": "सतक व पूर्वाधार" },
+      "title": {
+        "en": "Old Baneshwor–Shankhamul Inner Road Blacktopping & Tactile Sidewalks",
+        "ne": "पुरानो बानेश्वर–शंखमूल भित्री सडक कालोपत्रे र पैदलमार्ग सुधार",
+        "new": "पुलांगु बानेश्वर–शंखमूल दुनेया सतक पिच व न्यासि वनेगु लँ भिंकेगु"
+      },
+      "description": {
+        "en": "Upgrading 2.4 km of feeder lanes with asphalt overlay, wheelchair ramps, and solar LED streetlights.",
+        "ne": "२.४ कि.मि. भित्री सडकमा कालोपत्रे, अपाङ्गतामैत्री पैदलमार्ग र सौर्य LED सडक बत्ती जडान।",
+        "new": "२.४ कि.मि. दुनेया सतकय् कालोपत्रे, अपाङ्गतामैत्री लँ व सौर्य LED मत जडान।"
+      },
+      "allocatedNpr": 32500000,
+      "spentNpr": 24700000,
+      "status": "in_progress",
+      "beneficiaries": { "en": "~18,500 residents", "ne": "~१८,५०० बासिन्दा", "new": "~१८,५०० स्थानीय बासिन्दा" },
+      "contractor": { "en": "Consumer Committee + KMC Works Div.", "ne": "उपभोक्ता समिति र महानगर पूर्वाधार शाखा", "new": "उपभोक्ता समिति व महानगर पूर्वाधार शाखा" }
+    },
+    {
+      "id": "wb-102",
+      "wardId": "ward-10",
+      "wardName": { "en": "Ward 10 — Baneshwor", "ne": "वडा १० — बानेश्वर", "new": "वडा १० — बानेश्वर" },
+      "categoryId": "health",
+      "categoryName": { "en": "Health & Nutrition", "ne": "स्वास्थ्य र पोषण", "new": "उसाँय् व पोषण" },
+      "title": {
+        "en": "Ward 10 Urban Health Promotion Center Lab & Free Diagnostics",
+        "ne": "वडा १० शहरी स्वास्थ्य प्रवर्द्धन केन्द्र प्रयोगशाला र नि:शुल्क परीक्षण",
+        "new": "वडा १० शहरी उसाँय् केन्द्र प्रयोगशाला व नि:शुल्क जाँच"
+      },
+      "description": {
+        "en": "Free CBC, blood sugar, thyroid screening, maternal checkups, and essential medicines for senior citizens.",
+        "ne": "जेष्ठ नागरिक र स्थानीयका लागि नि:शुल्क रगत, सुगर, थाइराइड परीक्षण, मातृ स्वास्थ्य र अत्यावश्यक औषधि वितरण।",
+        "new": "ज्याथजिथि व स्थानीयतय्गु निंतिं नि:शुल्क हि, सुगर, थाइराइड जाँच व माःगु वासः इनेगु ज्या।"
+      },
+      "allocatedNpr": 9800000,
+      "spentNpr": 8900000,
+      "status": "completed",
+      "beneficiaries": { "en": "6,200+ annual patients", "ne": "६,२००+ वार्षिक सेवाग्राही", "new": "६,२००+ दँय् सेवाग्राही" },
+      "contractor": { "en": "KMC Public Health Dept.", "ne": "महानगर जनस्वास्थ्य विभाग", "new": "महानगर जनस्वास्थ्य विभाग" }
+    },
+    {
+      "id": "wb-103",
+      "wardId": "ward-16",
+      "wardName": { "en": "Ward 16 — Balaju", "ne": "वडा १६ — बालाजु", "new": "वडा १६ — बालाजु" },
+      "categoryId": "water",
+      "categoryName": { "en": "Water & Drainage", "ne": "खानेपानी र ढल निकास", "new": "त्वनेगु लः व ढल निकास" },
+      "title": {
+        "en": "Balaju–Naya Bazar Storm Drainage & Melamchi Feeder Pipe Rehabilitation",
+        "ne": "बालाजु–नयाँबजार वर्षाती ढल र मेलम्ची वितरण पाइप मर्मत",
+        "new": "बालाजु–न्हूबजाः वाया ढल व मेलम्ची लःया पाइप मर्मत"
+      },
+      "description": {
+        "en": "Preventing monsoon waterlogging along Machhapokhari corridor and replacing leaking community distribution lines.",
+        "ne": "माछापोखरी क्षेत्रको बर्खायाम डुबान न्यूनीकरण तथा चुहावट भएका सामुदायिक खानेपानी पाइप प्रतिस्थापन।",
+        "new": "माछापोखरी लागाया बर्खा लः जाइगु समस्या ज्यंकेगु व लः चुइगु सामुदायिक पाइप हिलेगु।"
+      },
+      "allocatedNpr": 28000000,
+      "spentNpr": 18200000,
+      "status": "in_progress",
+      "beneficiaries": { "en": "~24,000 households", "ne": "~२४,००० घरधुरी", "new": "~२४,००० छेँजः" },
+      "contractor": { "en": "KUKL Joint Ward Taskforce", "ne": "केयूकेएल र वडा संयुक्त कार्यदल", "new": "केयूकेएल व वडा संयुक्त कार्यदल" }
+    },
+    {
+      "id": "wb-104",
+      "wardId": "ward-16",
+      "wardName": { "en": "Ward 16 — Balaju", "ne": "वडा १६ — बालाजु", "new": "वडा १६ — बालाजु" },
+      "categoryId": "education",
+      "categoryName": { "en": "Education & Schools", "ne": "शिक्षा र विद्यालय", "new": "शिक्षा व ब्वनेकुथि" },
+      "title": {
+        "en": "Community School STEAM Labs & Smart Classrooms (3 Schools)",
+        "ne": "सामुदायिक विद्यालयमा STEAM प्रयोगशाला र स्मार्ट कक्षाकोठा (३ विद्यालय)",
+        "new": "सामुदायिक ब्वनेकुथिइ STEAM प्रयोगशाला व स्मार्ट क्वथा (३ ब्वनेकुथि)"
+      },
+      "description": {
+        "en": "Installing 60 desktop computers, robotics kits, interactive boards, and high-speed fiber internet in Ward 16 public schools.",
+        "ne": "वडा १६ का ३ सामुदायिक विद्यालयमा ६० कम्प्युटर, रोबोटिक्स किट, स्मार्ट बोर्ड र उच्च गतिको इन्टरनेट जडान।",
+        "new": "वडा १६ या ३ सामुदायिक ब्वनेकुथिइ ६० कम्प्युटर, रोबोटिक्स किट, स्मार्ट बोर्ड व इन्टरनेट जडान।"
+      },
+      "allocatedNpr": 12400000,
+      "spentNpr": 11200000,
+      "status": "completed",
+      "beneficiaries": { "en": "2,150 students", "ne": "२,१५० विद्यार्थी", "new": "२,१५० ब्वनामि" },
+      "contractor": { "en": "School Management Committees", "ne": "विद्यालय व्यवस्थापन समितिहरू", "new": "ब्वनेकुथि व्यवस्थापन समितित" }
+    },
+    {
+      "id": "wb-105",
+      "wardId": "ward-3",
+      "wardName": { "en": "Ward 3 — Maharajgunj", "ne": "वडा ३ — महाराजगञ्ज", "new": "वडा ३ — महाराजगञ्ज" },
+      "categoryId": "digital",
+      "categoryName": { "en": "Digital Governance", "ne": "डिजिटल सुशासन", "new": "डिजिटल सुशासन" },
+      "title": {
+        "en": "Paperless Ward Sifaris, QR Token Queue & Public Wi-Fi Parks",
+        "ne": "कागजरहित वडा सिफारिस, QR टोकन प्रणाली र सार्वजनिक पार्क वाइफाइ",
+        "new": "भ्वंरहित वडा सिफारिस, QR टोकन प्रणाली व सार्वजनिक पार्क वाइफाइ"
+      },
+      "description": {
+        "en": "Digitizing birth/marriage/tax recommendations with live SMS tracking and deploying free civic Wi-Fi across 4 community parks.",
+        "ne": "जन्म/विवाह/कर सिफारिसलाई डिजिटल र SMS ट्र्याकिङयुक्त बनाउने तथा ४ सामुदायिक पार्कमा नि:शुल्क वाइफाइ जडान।",
+        "new": "जन्म/इहिपा/कर सिफारिस डिजिटल व SMS ट्र्याकिङ यायेगु अले ४ सामुदायिक पार्कय् नि:शुल्क वाइफाइ तयेगु।"
+      },
+      "allocatedNpr": 6500000,
+      "spentNpr": 5100000,
+      "status": "in_progress",
+      "beneficiaries": { "en": "All Ward 3 citizens", "ne": "वडा ३ का सम्पूर्ण नागरिक", "new": "वडा ३ या फुक्क नागरिक" },
+      "contractor": { "en": "KMC IT Department", "ne": "महानगर सूचना प्रविधि विभाग", "new": "महानगर सूचना प्रविधि विभाग" }
+    },
+    {
+      "id": "wb-106",
+      "wardId": "ward-3",
+      "wardName": { "en": "Ward 3 — Maharajgunj", "ne": "वडा ३ — महाराजगञ्ज", "new": "वडा ३ — महाराजगञ्ज" },
+      "categoryId": "infrastructure",
+      "categoryName": { "en": "Roads & Infrastructure", "ne": "सडक र पूर्वाधार", "new": "सतक व पूर्वाधार" },
+      "title": {
+        "en": "Bansbari–Chakrapath Pedestrian Footbridge Lighting & Green Belt",
+        "ne": "बाँसबारी–चक्रपथ आकाशे पुल बत्ती र हरियाली उद्यान निर्माण",
+        "new": "बाँसबारी–चक्रपथ आकाशे ताँ मत व वाउँ उद्यान निर्माण"
+      },
+      "description": {
+        "en": "Safety lighting, CCTV cameras, rainwater recharge pits, and shaded resting benches near Teaching Hospital corridor.",
+        "ne": "शिक्षण अस्पताल क्षेत्र नजिक सुरक्षा बत्ती, CCTV, आकाशे पानी पुनर्भरण खाल्डो र विश्रामस्थल निर्माण।",
+        "new": "शिक्षण अस्पताल लागा सतिक सुरक्षा मत, CCTV, वाया लः स्वथनेगु गाः व फल्चा दयेकेगु।"
+      },
+      "allocatedNpr": 15000000,
+      "spentNpr": 4500000,
+      "status": "tender_open",
+      "beneficiaries": { "en": "30,000+ daily commuters", "ne": "३०,०००+ दैनिक यात्रु", "new": "३०,०००+ न्हिथंया यात्रु" },
+      "contractor": { "en": "Public Procurement (e-GP Bid #KMC-082-31)", "ne": "सार्वजनिक बोलपत्र (e-GP #KMC-082-31)", "new": "सार्वजनिक बोलपत्र (e-GP #KMC-082-31)" }
+    },
+    {
+      "id": "wb-107",
+      "wardId": "ward-22",
+      "wardName": { "en": "Ward 22 — New Road", "ne": "वडा २२ — न्यूरोड", "new": "वडा २२ — न्हूसतक (न्यूरोड)" },
+      "categoryId": "water",
+      "categoryName": { "en": "Water & Drainage", "ne": "खानेपानी र ढल निकास", "new": "त्वनेगु लः व ढल निकास" },
+      "title": {
+        "en": "Historic Hiti (Stone Spout) Conservation & Underground Fire Hydrants",
+        "ne": "ऐतिहासिक ढुङ्गेधारा संरक्षण र भूमिगत अग्नि नियन्त्रण हाइड्रेन्ट",
+        "new": "ऐतिहासिक लोहंहिति संरक्षण व भूमिगत मि स्यायेगु हाइड्रेन्ट"
+      },
+      "description": {
+        "en": "Restoring traditional stone water spouts and installing high-pressure fire hydrants for dense heritage alleyways in New Road/Tebahal.",
+        "ne": "न्यूरोड र टेबहालका घना ऐतिहासिक गल्लीहरूमा परम्परागत ढुङ्गेधारा मर्मत र उच्च चापयुक्त अग्नि नियन्त्रण हाइड्रेन्ट जडान।",
+        "new": "न्हूसतक व तेबहाःया ऐतिहासिक गल्लीइ परम्परागत लोहंहिति मर्मत व मि स्यायेगु हाइड्रेन्ट जडान।"
+      },
+      "allocatedNpr": 19500000,
+      "spentNpr": 16800000,
+      "status": "in_progress",
+      "beneficiaries": { "en": "14,000+ residents & shopkeepers", "ne": "१४,०००+ स्थानीय तथा व्यवसायी", "new": "१४,०००+ स्थानीय व पसल्यात" },
+      "contractor": { "en": "Heritage Conservation User Group", "ne": "सम्पदा संरक्षण उपभोक्ता समिति", "new": "सम्पदा संरक्षण उपभोक्ता समिति" }
+    },
+    {
+      "id": "wb-108",
+      "wardId": "ward-22",
+      "wardName": { "en": "Ward 22 — New Road", "ne": "वडा २२ — न्यूरोड", "new": "वडा २२ — न्हूसतक (न्यूरोड)" },
+      "categoryId": "digital",
+      "categoryName": { "en": "Digital Governance", "ne": "डिजिटल सुशासन", "new": "डिजिटल सुशासन" },
+      "title": {
+        "en": "Smart Heritage Signage & QR Citizen Grievance Kiosk",
+        "ne": "स्मार्ट सम्पदा सूचना पाटी र QR नागरिक गुनासो किओस्क",
+        "new": "स्मार्ट सम्पदा सूचना पाटी व QR नागरिक गुनासो किओस्क"
+      },
+      "description": {
+        "en": "Trilingual Nepali/English/Nepal Bhasa QR plaques at 20 heritage spots and a live digital grievance kiosk at the Ward Office.",
+        "ne": "२० ऐतिहासिक स्थलमा नेपाली/अङ्ग्रेजी/नेपाल भाषाका QR सूचना पाटी र वडा कार्यालयमा डिजिटल गुनासो किओस्क स्थापना।",
+        "new": "२० ऐतिहासिक थासय् नेपाल भाषा, नेपाली व अङ्ग्रेजीया QR सूचना पाटी अले वडा ज्याकुथिइ डिजिटल गुनासो किओस्क।"
+      },
+      "allocatedNpr": 5400000,
+      "spentNpr": 5400000,
+      "status": "completed",
+      "beneficiaries": { "en": "Citizens & heritage visitors", "ne": "स्थानीय नागरिक तथा पर्यटक", "new": "स्थानीय नागरिक व पर्यटक" },
+      "contractor": { "en": "Ward 22 Heritage & IT Committee", "ne": "वडा २२ सम्पदा तथा सूचना समिति", "new": "वडा २२ सम्पदा व सूचना समिति" }
+    }
+  ]
+}

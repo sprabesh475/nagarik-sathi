@@ -1,0 +1,236 @@
+[
+  {
+    "code": "DOP-403-NID",
+    "portal": "e-Passport (DoP)",
+    "portalKey": "dop",
+    "severity": "high",
+    "title": {
+      "en": "National ID (NIN) Verification Mismatch",
+      "ne": "राष्ट्रिय परिचयपत्र (NIN) विवरण मेल नखाएको",
+      "new": "राष्ट्रिय परिचयपत्र (NIN) विवरण ज्वःमलाःगु"
+    },
+    "meaning": {
+      "en": "The e-Passport pre-enrollment portal could not match your 10-digit National ID number with the DoNIDCR database — usually due to a typo in Date of Birth (BS vs AD) or Citizenship issue district.",
+      "ne": "तपाईंको १० अङ्कको राष्ट्रिय परिचयपत्र नम्बर (NIN) राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागको डाटाबेससँग मेल खाएन — सामान्यतया जन्ममिति (वि.सं./ई.सं.) वा नागरिकता जारी जिल्ला फरक पर्दा यो त्रुटि आउँछ।",
+      "new": "छिगु १० ल्याःया राष्ट्रिय परिचयपत्र नम्बर (NIN) पञ्जीकरण विभागया डाटाबेसलिसे ज्वःमलात — सामान्यतया बुदिं (वि.सं./ई.सं.) वा नागरिकता जारी जिल्ला पाःगु कारणं थ्व त्रुटि वइ।"
+    },
+    "fixes": [
+      {
+        "en": "Enter your 10-digit NIN without hyphens or spaces (e.g., 1234567890).",
+        "ne": "१० अङ्कको NIN हाइफन (-) वा खाली ठाउँ नराखी प्रविष्ट गर्नुहोस्।",
+        "new": "१० ल्याःया NIN हाइफन (-) वा खाली थाय् मतसे च्वयादिसँ।"
+      },
+      {
+        "en": "Verify that your Citizenship number uses exact slashes/hyphens as printed on your NID slip.",
+        "ne": "राष्ट्रिय परिचयपत्र स्लिपमा लेखिएकै ढाँचामा नागरिकता नम्बर (स्ल्यास/हाइफन सहित) लेख्नुहोस्।",
+        "new": "राष्ट्रिय परिचयपत्र स्लिपय् च्वयातःथें हे नागरिकता नम्बर (स्ल्यास/हाइफन सहित) च्वयादिसँ।"
+      },
+      {
+        "en": "If enrolled within the last 48 hours, wait 24–72 hours for DoNIDCR to sync, or call 1104 / visit your DAO NID desk.",
+        "ne": "यदि ४८ घण्टाभित्र मात्र दर्ता गर्नुभएको हो भने डाटा सिङ्क हुन २४–७२ घण्टा पर्खनुहोस् वा जि.प्र.का. को NIN कक्षमा सम्पर्क गर्नुहोस्।",
+        "new": "यदि ४८ घौ दुने जक दर्ता यानादीगु जूसा डाटा सिङ्क जुइत २४–७२ घौ पियादिसँ वा जि.प्र.का. या NIN क्वथाय् स्वापू तयादिसँ।"
+      }
+    ],
+    "helpline": {
+      "en": "DoP Support: 01-5970330 | DoNIDCR: 01-4211563",
+      "ne": "राहदानी विभाग: ०१-५९७०३३० | पञ्जीकरण विभाग: ०१-४२११५६३",
+      "new": "राहदानी विभाग: ०१-५९७०३३० | पञ्जीकरण विभाग: ०१-४२११५६३"
+    },
+    "keywords": ["nin", "nid", "passport", "dop", "403", "mismatch", "national id", "राहदानी", "परिचयपत्र"]
+  },
+  {
+    "code": "DOTM-502-BIOMETRIC",
+    "portal": "Driving License (DoTM)",
+    "portalKey": "dotm",
+    "severity": "high",
+    "title": {
+      "en": "TMIS Appointment Slot Locked / Biometric Sync Timeout",
+      "ne": "TMIS स्लट लक वा बायोमेट्रिक सर्भर टाइमआउट",
+      "new": "TMIS स्लट लक वा बायोमेट्रिक सर्भर टाइमआउट"
+    },
+    "meaning": {
+      "en": "The Transport Management Information System (TMIS) server timed out while confirming your visit slot or failed to sync your pending application across provincial databases.",
+      "ne": "भेटघाट मिति सुरक्षित गर्दा वा प्रादेशिक डाटाबेसमा आवेदन सिङ्क हुँदा यातायात व्यवस्था विभागको TMIS सर्भर टाइमआउट भएको छ।",
+      "new": "वनेगु न्हि बुक यायेबलय् वा प्रादेशिक डाटाबेसय् आवेदन सिङ्क जुइबलय् यातायात व्यवस्था विभागया TMIS सर्भर टाइमआउट जूगु दु।"
+    },
+    "fixes": [
+      {
+        "en": "Do NOT create a duplicate profile; log back in using your mobile number & OTP and open 'My Applications'.",
+        "ne": "अर्को नयाँ प्रोफाइल नबनाउनुहोस्; सोही मोबाइल नम्बर र OTP बाट लग-इन गरी 'My Applications' मा हेर्नुहोस्।",
+        "new": "मेगु न्हूगु प्रोफाइल मदयेकादिसँ; उगु हे मोबाइल नम्बर व OTP पाखें लग-इन यानाः 'My Applications' स्वयादिसँ।"
+      },
+      {
+        "en": "If status shows 'Pending Payment/Visit', click 'Download Reference' — your slot was already reserved.",
+        "ne": "यदि स्थिति 'Pending' देखिएमा 'Download Reference' क्लिक गर्नुहोस् — तपाईंको मिति बुक भइसकेको हुन्छ।",
+        "new": "स्थिति 'Pending' क्यंसा 'Download Reference' तियादिसँ — छिगु न्हि न्ह्यःने हे बुक जुइधुंकल।"
+      },
+      {
+        "en": "Try off-peak hours (6:30 AM – 8:30 AM NST) when provincial TMIS traffic is lowest.",
+        "ne": "सर्भर चाप कम हुने समय (बिहान ६:३० – ८:३० बजे) मा पुनः प्रयास गर्नुहोस्।",
+        "new": "सर्भर चाप म्हो जुइगु ई (सुथय् ६:३० – ८:३० बजे) य् हाकनं कुतः यानादिसँ।"
+      }
+    ],
+    "helpline": {
+      "en": "DoTM Hotline: 01-4474921 | portal: applydlnew.dotm.gov.np",
+      "ne": "यातायात विभाग: ०१-४४७४९२१ | पोर्टल: applydlnew.dotm.gov.np",
+      "new": "यातायात विभाग: ०१-४४७४९२१ | पोर्टल: applydlnew.dotm.gov.np"
+    },
+    "keywords": ["dotm", "tmis", "502", "slot", "license", "biometric", "timeout", "लाइसेन्स", "यातायात"]
+  },
+  {
+    "code": "NAGARIK-409-SIM",
+    "portal": "Nagarik App",
+    "portalKey": "nagarik",
+    "severity": "medium",
+    "title": {
+      "en": "Mobile SIM Ownership Does Not Match Citizenship",
+      "ne": "मोबाइल सिम कार्ड नागरिकतासँग मेल नखाएको",
+      "new": "मोबाइल सिम कार्ड नागरिकतालिसे ज्वःमलाःगु"
+    },
+    "meaning": {
+      "en": "Nagarik App requires your NTC or Ncell mobile SIM to be registered strictly under your own Nepali Citizenship number. A SIM bought in a parent's or friend's name triggers code 409.",
+      "ne": "नागरिक एप प्रयोग गर्न NTC वा Ncell सिम आफ्नै नेपाली नागरिकतामा दर्ता भएको हुनुपर्छ। परिवार वा साथीको नामको सिम हुँदा कोड ४०९ देखिन्छ।",
+      "new": "नागरिक एप छ्यलेत NTC वा Ncell सिम थःगु हे नेपाली नागरिकताय् दर्ता जूगु जुइमाः। छेँजः वा पासाया नामया सिम जूसा कोड ४०९ क्यनी।"
+    },
+    "fixes": [
+      {
+        "en": "Dial *922# (Nepal Telecom) or *9966# (Ncell) to confirm whose name your SIM is registered under.",
+        "ne": "सिम कसको नाममा छ भनी हेर्न NTC मा *922# वा Ncell मा *9966# डायल गर्नुहोस्।",
+        "new": "सिम सुया नामय् दु धकाः स्वयेत NTC य् *922# वा Ncell य् *9966# डायल यानादिसँ।"
+      },
+      {
+        "en": "Visit the nearest NTC Counter or Ncell Centre with your original Citizenship + 1 PP photo to transfer SIM ownership.",
+        "ne": "सक्कल नागरिकता र १ प्रति फोटो सहित नजिकको NTC वा Ncell सेन्टरमा गई सिम आफ्नै नाममा नामसारी गर्नुहोस्।",
+        "new": "सक्कल नागरिकता व १ प्रति किपा ज्वनाः सतिकगु NTC वा Ncell सेन्टरय् वनाः सिम थःगु नामय् नामसारी यानादिसँ।"
+      },
+      {
+        "en": "Wait 2 hours after ownership update, then log out and re-verify inside Nagarik App.",
+        "ne": "नामसारी भएको २ घण्टापछि नागरिक एपमा पुनः प्रमाणीकरण गर्नुहोस्।",
+        "new": "नामसारी जूगु २ घौ लिपा नागरिक एपय् हाकनं प्रमाणीकरण यानादिसँ।"
+      }
+    ],
+    "helpline": {
+      "en": "Nagarik App Support: 1101 (Toll-Free) | support@nagarikapp.gov.np",
+      "ne": "नागरिक एप टोल-फ्री: ११०१ | support@nagarikapp.gov.np",
+      "new": "नागरिक एप टोल-फ्री: ११०१ | support@nagarikapp.gov.np"
+    },
+    "keywords": ["nagarik", "sim", "409", "ntc", "ncell", "ownership", "नागरिक एप", "सिम"]
+  },
+  {
+    "code": "IRD-401-PAN",
+    "portal": "Inland Revenue (IRD / PAN)",
+    "portalKey": "ird",
+    "severity": "medium",
+    "title": {
+      "en": "Personal PAN Submission / Login Token Expired",
+      "ne": "व्यक्तिगत PAN आवेदन वा लग-इन सेसन समाप्त",
+      "new": "व्यक्तिगत PAN आवेदन वा लग-इन सेसन क्वचाःगु"
+    },
+    "meaning": {
+      "en": "Your Taxpayer Portal session expired or your Submission Number has not yet been activated by your selected Inland Revenue Office (IRO) / Taxpayer Service Office (TSO).",
+      "ne": "तपाईंको करदाता पोर्टल सेसन समाप्त भएको छ वा छनोट गरिएको आन्तरिक राजस्व कार्यालयबाट Submission Number अझै स्वीकृत भएको छैन।",
+      "new": "छिगु करदाता पोर्टल सेसन क्वचाल वा ल्यःगु आन्तरिक राजस्व ज्याकुथिं Submission Number अझं स्वीकृत मजू।"
+    },
+    "fixes": [
+      {
+        "en": "Save your 12-digit Submission Number immediately before refreshing the IRD portal.",
+        "ne": "पोर्टल रिफ्रेस गर्नुअघि आफ्नो १२ अङ्कको Submission Number सुरक्षित टिप्नुहोस्।",
+        "new": "पोर्टल रिफ्रेस यायेन्ह्यः थःगु १२ ल्याःया Submission Number सुरक्षित च्वयाः तयादिसँ।"
+      },
+      {
+        "en": "For a brand-new Personal PAN, apply directly inside Nagarik App — it issues your 9-digit PAN instantly without visiting an IRO!",
+        "ne": "नयाँ व्यक्तिगत PAN को लागि सिधै नागरिक एपबाट आवेदन दिनुहोस् — कार्यालय नधाइकन तुरुन्तै ९ अङ्कको PAN प्राप्त हुन्छ!",
+        "new": "न्हूगु व्यक्तिगत PAN या निंतिं सिधै नागरिक एपं आवेदन बियादिसँ — ज्याकुथि मवँसे हे याकनं ९ ल्याःया PAN दइ!"
+      },
+      {
+        "en": "If updating an existing PAN, take your Submission printout and Citizenship to your assigned TSO counter.",
+        "ne": "पुरानो PAN विवरण सच्याउनुपर्ने भए Submission प्रिन्ट र नागरिकता लिई करदाता सेवा कार्यालय जानुहोस्।",
+        "new": "पुलांगु PAN विवरण भिंकेमाःसा Submission प्रिन्ट व नागरिकता ज्वनाः करदाता सेवा ज्याकुथिइ झासँ।"
+      }
+    ],
+    "helpline": {
+      "en": "IRD Helpline: 01-4415802 | portal: taxpayerportal.ird.gov.np",
+      "ne": "आन्तरिक राजस्व विभाग: ०१-४४१५८०२ | taxpayerportal.ird.gov.np",
+      "new": "आन्तरिक राजस्व विभाग: ०१-४४१५८०२ | taxpayerportal.ird.gov.np"
+    },
+    "keywords": ["pan", "ird", "tax", "401", "submission", "कर", "प्यान"]
+  },
+  {
+    "code": "DOP-422-EBP",
+    "portal": "e-Passport (DoP)",
+    "portalKey": "dop",
+    "severity": "medium",
+    "title": {
+      "en": "EBP Revenue Voucher Already Used or Invalid",
+      "ne": "EBP राजस्व भौचर पहिले नै प्रयोग भएको वा अमान्य",
+      "new": "EBP राजस्व भौचर न्ह्यःने हे छ्यःगु वा अमान्य"
+    },
+    "meaning": {
+      "en": "ConnectIPS or Rastriya Banijya Bank rejected the EBP payment code because the pre-enrollment appointment expired (older than 7 days) or the wrong revenue head was selected.",
+      "ne": "प्रि-इनरोलमेन्ट मिति नाघेकाले (७ दिनभन्दा पुरानो) वा गलत राजस्व शीर्षक छनोट भएकाले ConnectIPS वा बैंकले EBP कोड अस्वीकार गरेको छ।",
+      "new": "प्रि-इनरोलमेन्ट ई वंगु (७ न्हु स्वयां पुलांगु) वा गलत राजस्व शीर्षक ल्यःगुलिं ConnectIPS वा बैंकं EBP कोड अस्वीकार याःगु दु।"
+    },
+    "fixes": [
+      {
+        "en": "Confirm the EBP code matches your latest pre-enrollment PDF and the appointment date has not passed.",
+        "ne": "EBP कोड तपाईंको पछिल्लो PDF सँग मेल खाएको र मिति ननाघेको सुनिश्चित गर्नुहोस्।",
+        "new": "EBP कोड छिगु लिपांगु PDF लिसे मिलेजूगु व ई मवंगु स्वयादिसँ।"
+      },
+      {
+        "en": "If you edited your application, always pay using the NEW EBP code generated on the updated slip.",
+        "ne": "यदि फारम सच्याउनुभएको छ भने नयाँ स्लिपमा आएको नयाँ EBP कोडमै भुक्तानी गर्नुहोस्।",
+        "new": "फारम भिंकेधुंकाः न्हूगु स्लिपय् वःगु न्हूगु EBP कोडय् हे ध्यबा पुलादिसँ।"
+      },
+      {
+        "en": "Already debited from your bank? Download the ConnectIPS transaction PDF and show it at DoP Counter 1.",
+        "ne": "बैंक खाताबाट रकम काटिसकेको भए ConnectIPS रसिद डाउनलोड गरी राहदानी विभागको काउन्टर १ मा देखाउनुहोस्।",
+        "new": "बैंक खातां ध्यबा काटिधुंकूगु जूसा ConnectIPS रसिद डाउनलोड यानाः राहदानी विभागया काउन्टर १ य् क्यनादिसँ।"
+      }
+    ],
+    "helpline": {
+      "en": "ConnectIPS Support: 01-5970065 | DoP: 01-5970330",
+      "ne": "ConnectIPS सहायता: ०१-५९७००६५ | राहदानी विभाग: ०१-५९७०३३०",
+      "new": "ConnectIPS ग्वाहालि: ०१-५९७००६५ | राहदानी विभाग: ०१-५९७०३३०"
+    },
+    "keywords": ["ebp", "voucher", "payment", "connectips", "422", "bank", "भौचर", "भुक्तानी"]
+  },
+  {
+    "code": "TMIS-408-REVENUE",
+    "portal": "Driving License (DoTM)",
+    "portalKey": "dotm",
+    "severity": "low",
+    "title": {
+      "en": "Trial Result Sync Delay — Revenue Payment Locked",
+      "ne": "ट्रायल नतिजा अपडेट ढिलाइ — राजस्व भुक्तानी लक",
+      "new": "ट्रायल लिच्वः अपडेट लिबाःगु — राजस्व भुक्तानी लक"
+    },
+    "meaning": {
+      "en": "You passed the driving trial, but attempting to pay the NPR 1,500 / 2,000 license fee shows 'Eligible record not found' because Traffic Police sheets take 7–10 working days to post into TMIS.",
+      "ne": "ट्रायल पास भए पनि ट्राफिक प्रहरीको नतिजा सिट TMIS प्रणालीमा प्रविष्ट हुन ७–१० कार्यदिन लाग्ने भएकाले राजस्व भुक्तानी अस्थायी रूपमा रोकिएको छ।",
+      "new": "ट्रायल पास जूसां ट्राफिक प्रहरीया लिच्वः TMIS प्रणालीइ दुथ्यायेत ७–१० ज्याया न्हि माःगुलिं राजस्व पुलेगु अस्थायी रूपं दिकातःगु दु।"
+    },
+    "fixes": [
+      {
+        "en": "Wait at least 7 working days (excluding Saturdays and public holidays) after your trial date.",
+        "ne": "ट्रायल दिएको मितिबाट कम्तीमा ७ कार्यदिन (शनिबार र सार्वजनिक बिदा बाहेक) पर्खनुहोस्।",
+        "new": "ट्रायल ब्यूगु न्हिंनिसें कम्तीमा ७ ज्याया न्हि (सञ्चरवाः व सार्वजनिक बिदा बाहेक) पियादिसँ।"
+      },
+      {
+        "en": "Check your Applicant ID status on applydlnew.dotm.gov.np before queuing at the bank.",
+        "ne": "बैंक लाइन बस्नुअघि अनलाइनमा आफ्नो Applicant ID बाट 'Trial Passed' देखिएको यकिन गर्नुहोस्।",
+        "new": "बैंक लाइनय् च्वनेन्ह्यः अनलाइनय् थःगु Applicant ID पाखें 'Trial Passed' क्यंगु स्वयादिसँ।"
+      },
+      {
+        "en": "If still missing after 15 days, take your stamped trial receipt to the Transport Office IT Room.",
+        "ne": "१५ दिनपछि पनि नदेखिएमा छाप लागेको ट्रायल रसिद लिई यातायात कार्यालयको कम्प्युटर शाखामा सम्पर्क गर्नुहोस्।",
+        "new": "१५ न्हु लिपा नं मक्यंसा छाप दुगु ट्रायल रसिद ज्वनाः यातायात ज्याकुथिया कम्प्युटर शाखाय् स्वापू तयादिसँ।"
+      }
+    ],
+    "helpline": {
+      "en": "DoTM Support: 01-4474921",
+      "ne": "यातायात व्यवस्था विभाग: ०१-४४७४९२१",
+      "new": "यातायात व्यवस्था विभाग: ०१-४४७४९२१"
+    },
+    "keywords": ["trial", "revenue", "408", "1500", "2000", "pass", "sync", "ट्रायल", "राजस्व"]
+  }
+]

@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "epassport",
+    "code": "DOP-EPP",
+    "icon": "passport",
+    "accent": "crimson",
+    "title": {
+      "en": "e-Passport Renewal",
+      "ne": "ई-राहदानी नवीकरण",
+      "new": "ई-राहदानी नवीकरण"
+    },
+    "subtitle": {
+      "en": "Department of Passports (DoP) / DAO",
+      "ne": "राहदानी विभाग (त्रिपुरेश्वर) / जि.प्र.का.",
+      "new": "राहदानी विभाग (त्रिपुरेश्वर) / जि.प्र.का."
+    },
+    "summary": {
+      "en": "Renew an expiring or expired MRP/e-Passport via online pre-enrollment, revenue voucher payment, and biometric capture.",
+      "ne": "अनलाइन प्रि-इनरोलमेन्ट, राजस्व भुक्तानी र बायोमेट्रिक विवरणमार्फत ई-राहदानी नवीकरण गर्ने प्रक्रिया।",
+      "new": "अनलाइन प्रि-इनरोलमेन्ट, राजस्व पुलेगु व बायोमेट्रिक विवरणपाखें ई-राहदानी नवीकरण यायेगु प्रक्रिया।"
+    },
+    "totalEstimatedTime": {
+      "en": "2–3 days (Urgent) / 10–15 days (Normal)",
+      "ne": "२–३ दिन (द्रुत) / १०–१५ दिन (सामान्य)",
+      "new": "२–३ न्हु (याकनं) / १०–१५ न्हु (सामान्य)"
+    },
+    "feeRange": {
+      "en": "NPR 5,000 – 12,000",
+      "ne": "रु. ५,००० – १२,०००",
+      "new": "रु. ५,००० – १२,०००"
+    },
+    "nodes": [
+      {
+        "id": "ep-1",
+        "stepNumber": 1,
+        "category": "online",
+        "position": { "x": 260, "y": 20 },
+        "title": {
+          "en": "Online Pre-Enrollment",
+          "ne": "अनलाइन प्रि-इनरोलमेन्ट",
+          "new": "अनलाइन प्रि-इनरोलमेन्ट"
+        },
+        "shortHint": {
+          "en": "emrtds.nepalpassport.gov.np",
+          "ne": "emrtds.nepalpassport.gov.np",
+          "new": "emrtds.nepalpassport.gov.np"
+        },
+        "description": {
+          "en": "Fill out the e-Passport Renewal form on the Department of Passports portal, enter your 10-digit National ID (NIN), pick an appointment date & office, and download the barcoded PDF form.",
+          "ne": "राहदानी विभागको पोर्टलमा नवीकरण फारम भर्नुहोस्, १० अङ्कको राष्ट्रिय परिचयपत्र नम्बर (NIN) राख्नुहोस्, मिति र कार्यालय छान्नुहोस् र बारकोड सहितको PDF डाउनलोड गर्नुहोस्।",
+          "new": "राहदानी विभागया पोर्टलय् नवीकरण फारम जायादिसँ, १० ल्याःया राष्ट्रिय परिचयपत्र नम्बर (NIN) तयादिसँ, न्हि व ज्याकुथि ल्ययाः बारकोड दुगु PDF डाउनलोड यानादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ep-1-doc-1",
+            "label": {
+              "en": "10-digit National ID (NIN) number",
+              "ne": "१० अङ्कको राष्ट्रिय परिचयपत्र नम्बर (NIN)",
+              "new": "१० ल्याःया राष्ट्रिय परिचयपत्र नम्बर (NIN)"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-1-doc-2",
+            "label": {
+              "en": "Scan/Photo of Citizenship Certificate (front & back)",
+              "ne": "नागरिकता प्रमाणपत्रको स्क्यान (अगाडि र पछाडि)",
+              "new": "नागरिकता प्रमाणपत्रया स्क्यान (न्ह्यःने व लिउने)"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-1-doc-3",
+            "label": {
+              "en": "Old MRP or e-Passport biodata page",
+              "ne": "पुरानो MRP वा ई-राहदानीको विवरण पृष्ठ",
+              "new": "पुलांगु MRP वा ई-राहदानीया विवरण पौ"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-1-doc-4",
+            "label": {
+              "en": "Printed Pre-Enrollment PDF with QR/Barcode",
+              "ne": "QR/बारकोड सहितको प्रि-इनरोलमेन्ट प्रिन्ट",
+              "new": "QR/बारकोड दुगु प्रि-इनरोलमेन्ट प्रिन्ट"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Free online submission",
+          "ne": "अनलाइन फारम नि:शुल्क",
+          "new": "अनलाइन फारम नि:शुल्क"
+        },
+        "office": {
+          "en": "Online Portal (emrtds.nepalpassport.gov.np)",
+          "ne": "अनलाइन पोर्टल (emrtds.nepalpassport.gov.np)",
+          "new": "अनलाइन पोर्टल (emrtds.nepalpassport.gov.np)"
+        },
+        "estimatedTime": {
+          "en": "15–20 mins",
+          "ne": "१५–२० मिनेट",
+          "new": "१५–२० मिनेट"
+        },
+        "proTip": {
+          "en": "Appointment slots for DoP Tripureshwor typically open at 11:00 AM NST on weekdays. Have your NIN verified beforehand.",
+          "ne": "त्रिपुरेश्वर राहदानी विभागको स्लट सामान्यतया कार्यदिन बिहान ११:०० बजे खुल्छ। पहिले नै NIN प्रमाणित गरेर राख्नुहोस्।",
+          "new": "त्रिपुरेश्वर राहदानी विभागया स्लट ज्याया न्हि सुथय् ११:०० बजे चायेकी। न्ह्यःने हे NIN प्रमाणित यानाः तयादिसँ।"
+        }
+      },
+      {
+        "id": "ep-2",
+        "stepNumber": 2,
+        "category": "office",
+        "position": { "x": 50, "y": 205 },
+        "title": {
+          "en": "Normal Track (DAO)",
+          "ne": "सामान्य सेवा (जि.प्र.का.)",
+          "new": "सामान्य सेवा (जि.प्र.का.)"
+        },
+        "shortHint": {
+          "en": "34 pages • NPR 5,000",
+          "ne": "३४ पृष्ठ • रु. ५,०००",
+          "new": "३४ पौ • रु. ५,०००"
+        },
+        "description": {
+          "en": "Apply at your home District Administration Office (DAO) or Ilaka Administration Office for the standard 34-page (NPR 5,000) or 66-page (NPR 10,000) passport.",
+          "ne": "आफ्नो जिल्ला प्रशासन कार्यालय (जि.प्र.का.) वा इलाका प्रशासन कार्यालयबाट ३४ पृष्ठ (रु. ५,०००) वा ६६ पृष्ठ (रु. १०,०००) को सामान्य राहदानीको लागि निवेदन दिनुहोस्।",
+          "new": "थःगु जिल्ला प्रशासन ज्याकुथि (जि.प्र.का.) पाखें ३४ पौ (रु. ५,०००) वा ६६ पौ (रु. १०,०००) या सामान्य राहदानीया निंतिं निवेदन बियादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ep-2-doc-1",
+            "label": {
+              "en": "Original Nepali Citizenship Certificate",
+              "ne": "सक्कल नेपाली नागरिकता प्रमाणपत्र",
+              "new": "सक्कल नेपाली नागरिकता प्रमाणपत्र"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-2-doc-2",
+            "label": {
+              "en": "Original Old Passport",
+              "ne": "सक्कल पुरानो राहदानी",
+              "new": "सक्कल पुलांगु राहदानी"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-2-doc-3",
+            "label": {
+              "en": "Migration / Marriage Certificate (if DAO differs)",
+              "ne": "बसाइँसराइ वा विवाह दर्ता (जिल्ला फरक भएमा)",
+              "new": "बसाइँसराइ वा इहिपा दर्ता (जिल्ला पाःसा)"
+            },
+            "required": false
+          }
+        ],
+        "feeNpr": 5000,
+        "feeNote": {
+          "en": "NPR 5,000 (34 pages) / NPR 10,000 (66 pages)",
+          "ne": "रु. ५,००० (३४ पृष्ठ) / रु. १०,००० (६६ पृष्ठ)",
+          "new": "रु. ५,००० (३४ पौ) / रु. १०,००० (६६ पौ)"
+        },
+        "office": {
+          "en": "District Administration Office (DAO) — Passport Counter",
+          "ne": "जिल्ला प्रशासन कार्यालय — राहदानी फाँट",
+          "new": "जिल्ला प्रशासन ज्याकुथि — राहदानी फाँट"
+        },
+        "estimatedTime": {
+          "en": "1–2 hours at office",
+          "ne": "कार्यालयमा १–२ घण्टा",
+          "new": "ज्याकुथिइ १–२ घौ"
+        },
+        "proTip": {
+          "en": "Normal DAO track saves NPR 7,000 if your travel date is at least 3 weeks away.",
+          "ne": "यदि यात्रा मिति कम्तीमा ३ हप्ता टाढा छ भने सामान्य सेवाले रु. ७,००० बचत गर्छ।",
+          "new": "यात्राया ई ३ वाः लिपा दुसा सामान्य सेवां रु. ७,००० ल्यनी।"
+        }
+      },
+      {
+        "id": "ep-3",
+        "stepNumber": 2,
+        "category": "decision",
+        "position": { "x": 470, "y": 205 },
+        "title": {
+          "en": "Urgent Track (DoP)",
+          "ne": "द्रुत सेवा (राहदानी विभाग)",
+          "new": "याकनं सेवा (राहदानी विभाग)"
+        },
+        "shortHint": {
+          "en": "2–3 working days • NPR 12,000",
+          "ne": "२–३ कार्यदिन • रु. १२,०००",
+          "new": "२–३ ज्याया न्हि • रु. १२,०००"
+        },
+        "description": {
+          "en": "Choose Urgent service at the Department of Passports, Tripureshwor (Kathmandu) to receive your renewed 34-page e-Passport within 2–3 working days.",
+          "ne": "२–३ कार्यदिनमै ३४ पृष्ठको ई-राहदानी प्राप्त गर्न त्रिपुरेश्वरस्थित राहदानी विभागको द्रुत सेवा छनोट गर्नुहोस्।",
+          "new": "२–३ ज्याया न्हि दुने हे ३४ पौया ई-राहदानी कायेत त्रिपुरेश्वरया राहदानी विभागया याकनं सेवा ल्ययादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ep-3-doc-1",
+            "label": {
+              "en": "Original Nepali Citizenship Certificate",
+              "ne": "सक्कल नेपाली नागरिकता प्रमाणपत्र",
+              "new": "सक्कल नेपाली नागरिकता प्रमाणपत्र"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-3-doc-2",
+            "label": {
+              "en": "Original Old Passport",
+              "ne": "सक्कल पुरानो राहदानी",
+              "new": "सक्कल पुलांगु राहदानी"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-3-doc-3",
+            "label": {
+              "en": "Citizenship Verification Slip (if issued outside valley)",
+              "ne": "नागरिकता अभिलेख प्रमाणीकरण (उपत्यका बाहिरको भए)",
+              "new": "नागरिकता अभिलेख प्रमाणीकरण (स्वनिगः पिनेया जूसा)"
+            },
+            "required": false
+          }
+        ],
+        "feeNpr": 12000,
+        "feeNote": {
+          "en": "NPR 12,000 (34 pages urgent) / NPR 20,000 (66 pages)",
+          "ne": "रु. १२,००० (३४ पृष्ठ द्रुत) / रु. २०,००० (६६ पृष्ठ)",
+          "new": "रु. १२,००० (३४ पौ याकनं) / रु. २०,००० (६६ पौ)"
+        },
+        "office": {
+          "en": "Department of Passports, Tripureshwor — Ground Floor Desk",
+          "ne": "राहदानी विभाग, त्रिपुरेश्वर — भुइँतला डेस्क",
+          "new": "राहदानी विभाग, त्रिपुरेश्वर — छेंदि डेस्क"
+        },
+        "estimatedTime": {
+          "en": "1–2 hours at DoP",
+          "ne": "विभागमा १–२ घण्टा",
+          "new": "विभागय् १–२ घौ"
+        },
+        "proTip": {
+          "en": "Arrive 30 minutes before your appointment slot; entry gates strictly check the time printed on your PDF.",
+          "ne": "तोकिएको समयभन्दा ३० मिनेट अगाडि पुग्नुहोस्; गेटमा PDF मा उल्लेखित समय कडाइका साथ जाँच गरिन्छ।",
+          "new": "क्वःछिनातःगु ई स्वयां ३० मिनेट न्ह्यःने थ्यंकादिसँ; गेटय् PDF या ई कडाकथं स्वइ।"
+        }
+      },
+      {
+        "id": "ep-4",
+        "stepNumber": 3,
+        "category": "payment",
+        "position": { "x": 260, "y": 395 },
+        "title": {
+          "en": "Revenue Payment (RBB / ConnectIPS)",
+          "ne": "राजस्व भुक्तानी (रा.वा. बैंक / ConnectIPS)",
+          "new": "राजस्व पुलेगु (रा.वा. बैंक / ConnectIPS)"
+        },
+        "shortHint": {
+          "en": "Pay EBP code before biometrics",
+          "ne": "बायोमेट्रिक अघि EBP कोडमा भुक्तानी",
+          "new": "बायोमेट्रिक न्ह्यःने EBP कोडय् पुलेगु"
+        },
+        "description": {
+          "en": "Pay the government revenue fee using the EBP voucher code on your pre-enrollment slip via ConnectIPS, bank app, or the Rastriya Banijya Bank counter inside the office.",
+          "ne": "प्रि-इनरोलमेन्ट फारममा रहेको EBP कोड प्रयोग गरी ConnectIPS, बैंक एप वा कार्यालयभित्रको राष्ट्रिय वाणिज्य बैंक काउन्टरमा राजस्व बुझाउनुहोस्।",
+          "new": "प्रि-इनरोलमेन्ट फारम्य् दुगु EBP कोड छ्यलाः ConnectIPS, बैंक एप वा ज्याकुथि दुनेया राष्ट्रिय वाणिज्य बैंक काउन्टरय् राजस्व पुलादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ep-4-doc-1",
+            "label": {
+              "en": "EBP Payment Slip / Pre-Enrollment Barcode",
+              "ne": "EBP भुक्तानी स्लिप / बारकोड फारम",
+              "new": "EBP भुक्तानी स्लिप / बारकोड फारम"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-4-doc-2",
+            "label": {
+              "en": "Bank Voucher Receipt or Digital Payment Screenshot",
+              "ne": "बैंक भौचर रसिद वा डिजिटल भुक्तानी प्रमाण",
+              "new": "बैंक भौचर रसिद वा डिजिटल भुक्तानी प्रमाण"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 5000,
+        "feeNote": {
+          "en": "Matches your selected track (NPR 5,000 or 12,000)",
+          "ne": "छनोट गरिएको सेवा अनुसार (रु. ५,००० वा १२,०००)",
+          "new": "ल्यःगु सेवाकथं (रु. ५,००० वा १२,०००)"
+        },
+        "office": {
+          "en": "Rastriya Banijya Bank Counter / ConnectIPS Online",
+          "ne": "राष्ट्रिय वाणिज्य बैंक काउन्टर / ConnectIPS अनलाइन",
+          "new": "राष्ट्रिय वाणिज्य बैंक काउन्टर / ConnectIPS अनलाइन"
+        },
+        "estimatedTime": {
+          "en": "10–25 mins",
+          "ne": "१०–२५ मिनेट",
+          "new": "१०–२५ मिनेट"
+        },
+        "proTip": {
+          "en": "Paying via ConnectIPS the evening before your appointment skips the bank queue completely.",
+          "ne": "अघिल्लो साँझ नै ConnectIPS मार्फत भुक्तानी गर्दा बैंकको लामो लाइन बस्नु पर्दैन।",
+          "new": "न्ह्यःया बहनी हे ConnectIPS पाखें पुलादिल धाःसा बैंकया ताःहाकःगु लाइनय् च्वने म्वाल।"
+        }
+      },
+      {
+        "id": "ep-5",
+        "stepNumber": 4,
+        "category": "office",
+        "position": { "x": 260, "y": 585 },
+        "title": {
+          "en": "Live Biometric Capture",
+          "ne": "प्रत्यक्ष बायोमेट्रिक विवरण दर्ता",
+          "new": "प्रत्यक्ष बायोमेट्रिक विवरण दर्ता"
+        },
+        "shortHint": {
+          "en": "Photo, fingerprints & signature",
+          "ne": "फोटो, औंठाछाप र हस्ताक्षर",
+          "new": "किपा, पतिंछाप व ल्हाःचिं"
+        },
+        "description": {
+          "en": "Present your verified documents and payment receipt at the enrollment booth. Staff capture your live ICAO-compliant photo, 10 fingerprints, and digital signature. Verify your name spelling on screen.",
+          "ne": "प्रमाणित कागजात र रसिद बुथमा पेश गर्नुहोस्। कर्मचारीले तपाईंको प्रत्यक्ष फोटो, दशै औंलाको छाप र डिजिटल हस्ताक्षर लिनेछन्। स्क्रिनमा नामको हिज्जे ध्यानपूर्वक जाँच्नुहोस्।",
+          "new": "प्रमाणित भ्वं व रसिद बुथय् क्यनादिसँ। कर्मचारीं छिगु किपा, झिगुलिं पतिंछाप व डिजिटल ल्हाःचिं काइ। स्क्रिनय् नांया हिज्जे बांलाक स्वयादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ep-5-doc-1",
+            "label": {
+              "en": "Verified Pre-Enrollment Slip & Payment Receipt",
+              "ne": "प्रमाणित प्रि-इनरोलमेन्ट र राजस्व रसिद",
+              "new": "प्रमाणित प्रि-इनरोलमेन्ट व राजस्व रसिद"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-5-doc-2",
+            "label": {
+              "en": "Original Citizenship + Old Passport",
+              "ne": "सक्कल नागरिकता र पुरानो राहदानी",
+              "new": "सक्कल नागरिकता व पुलांगु राहदानी"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Included in passport fee",
+          "ne": "राहदानी दस्तुरमै समावेश",
+          "new": "राहदानी दस्तुरय् हे दुथ्याः"
+        },
+        "office": {
+          "en": "Biometric Enrollment Room — Counters 1–12",
+          "ne": "बायोमेट्रिक दर्ता कक्ष — काउन्टर १–१२",
+          "new": "बायोमेट्रिक दर्ता क्वथा — काउन्टर १–१२"
+        },
+        "estimatedTime": {
+          "en": "20–40 mins",
+          "ne": "२०–४० मिनेट",
+          "new": "२०–४० मिनेट"
+        },
+        "proTip": {
+          "en": "Wear dark, plain clothing (avoid white tops) and remove glasses/earrings for a fast biometric photo pass.",
+          "ne": "सेतो लुगा नलगाउनुहोस्; गाढा रङको सादा लुगा लगाउनुहोस् र चस्मा हटाउनुहोस्।",
+          "new": "तुयुगु वसः मफियादिसँ; गाढा रङया सादा वसः फियादिसँ व चस्मा लिकयादिसँ।"
+        }
+      },
+      {
+        "id": "ep-6",
+        "stepNumber": 5,
+        "category": "pickup",
+        "position": { "x": 260, "y": 775 },
+        "title": {
+          "en": "SMS Alert & Passport Collection",
+          "ne": "SMS सूचना र राहदानी संकलन",
+          "new": "SMS सूचना व राहदानी कायेगु"
+        },
+        "shortHint": {
+          "en": "Collect in person with old passport",
+          "ne": "पुरानो राहदानी सहित स्वयं उपस्थित",
+          "new": "पुलांगु राहदानी ज्वनाः थः हे वनेगु"
+        },
+        "description": {
+          "en": "Once you receive the 'Ready for Collection' SMS from DoP, visit the distribution counter with your enrollment receipt and old passport (which gets corner-cancelled and returned).",
+          "ne": "राहदानी विभागबाट 'Ready for Collection' SMS आएपछि दर्ता रसिद र पुरानो राहदानी लिई वितरण काउन्टरबाट नयाँ ई-राहदानी बुझ्नुहोस्।",
+          "new": "राहदानी विभागं 'Ready for Collection' SMS वयेधुंकाः दर्ता रसिद व पुलांगु राहदानी ज्वनाः वितरण काउन्टरं न्हूगु ई-राहदानी कायादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ep-6-doc-1",
+            "label": {
+              "en": "Biometric Enrollment Receipt",
+              "ne": "बायोमेट्रिक दर्ता रसिद",
+              "new": "बायोमेट्रिक दर्ता रसिद"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-6-doc-2",
+            "label": {
+              "en": "Original Old Passport (for cancellation punch)",
+              "ne": "सक्कल पुरानो राहदानी (रद्द चिन्ह लगाउन)",
+              "new": "सक्कल पुलांगु राहदानी (रद्द चिं तयेत)"
+            },
+            "required": true
+          },
+          {
+            "id": "ep-6-doc-3",
+            "label": {
+              "en": "Original Citizenship Certificate",
+              "ne": "सक्कल नागरिकता प्रमाणपत्र",
+              "new": "सक्कल नागरिकता प्रमाणपत्र"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "No collection fee",
+          "ne": "वितरण शुल्क लाग्दैन",
+          "new": "वितरण शुल्क म्वाः"
+        },
+        "office": {
+          "en": "Passport Distribution Counter (DoP / DAO)",
+          "ne": "राहदानी वितरण काउन्टर (विभाग / जि.प्र.का.)",
+          "new": "राहदानी वितरण काउन्टर (विभाग / जि.प्र.का.)"
+        },
+        "estimatedTime": {
+          "en": "15–30 mins",
+          "ne": "१५–३० मिनेट",
+          "new": "१५–३० मिनेट"
+        },
+        "proTip": {
+          "en": "Check the polycarbonate chip page immediately for spelling, DOB, and citizenship number before leaving the counter.",
+          "ne": "काउन्टर छोड्नुअघि नै राहदानीमा नाम, जन्ममिति र नागरिकता नम्बर ठीक छ कि छैन जाँच गर्नुहोस्।",
+          "new": "काउन्टर त्वःतेन्ह्यः हे राहदानीइ नां, बुदिं व नागरिकता नम्बर मिलेजूगु स्वयादिसँ।"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "ep-e1",
+        "source": "ep-1",
+        "target": "ep-2",
+        "label": { "en": "Normal (10–15d)", "ne": "सामान्य (१०–१५ दिन)", "new": "सामान्य (१०–१५ न्हु)" },
+        "variant": "normal"
+      },
+      {
+        "id": "ep-e2",
+        "source": "ep-1",
+        "target": "ep-3",
+        "label": { "en": "Urgent (2–3d)", "ne": "द्रुत (२–३ दिन)", "new": "याकनं (२–३ न्हु)" },
+        "variant": "urgent",
+        "animated": true
+      },
+      {
+        "id": "ep-e3",
+        "source": "ep-2",
+        "target": "ep-4",
+        "variant": "normal"
+      },
+      {
+        "id": "ep-e4",
+        "source": "ep-3",
+        "target": "ep-4",
+        "variant": "urgent",
+        "animated": true
+      },
+      {
+        "id": "ep-e5",
+        "source": "ep-4",
+        "target": "ep-5",
+        "label": { "en": "Voucher Verified", "ne": "भौचर प्रमाणित", "new": "भौचर प्रमाणित" },
+        "variant": "primary"
+      },
+      {
+        "id": "ep-e6",
+        "source": "ep-5",
+        "target": "ep-6",
+        "label": { "en": "SMS Ready", "ne": "SMS प्राप्त", "new": "SMS वल" },
+        "variant": "primary"
+      }
+    ]
+  },
+  {
+    "id": "citizenship",
+    "code": "DAO-NGK",
+    "icon": "shield",
+    "accent": "blue",
+    "title": {
+      "en": "Citizenship Certificate (Nagarikta)",
+      "ne": "नागरिकता प्रमाणपत्र (वंशज)",
+      "new": "नागरिकता प्रमाणपत्र (वंशज)"
+    },
+    "subtitle": {
+      "en": "Ward Office & District Administration Office (DAO)",
+      "ne": "वडा कार्यालय र जिल्ला प्रशासन कार्यालय (जि.प्र.का.)",
+      "new": "वडा ज्याकुथि व जिल्ला प्रशासन ज्याकुथि (जि.प्र.का.)"
+    },
+    "summary": {
+      "en": "First-time Nepali Citizenship by descent (for citizens aged 16+): Ward Sifaris, family Sanakhat, and DAO issuance.",
+      "ne": "१६ वर्ष पूरा भएका नेपाली नागरिकका लागि वंशजको आधारमा नागरिकता प्रमाणपत्र बनाउने पूर्ण चरणबद्ध प्रक्रिया।",
+      "new": "१६ दँ क्यंपिं नेपाली नागरिकया निंतिं वंशजया आधारय् नागरिकता प्रमाणपत्र दयेकेगु पूवंगु प्रक्रिया।"
+    },
+    "totalEstimatedTime": {
+      "en": "1–2 working days",
+      "ne": "१–२ कार्यदिन",
+      "new": "१–२ ज्याया न्हि"
+    },
+    "feeRange": {
+      "en": "NPR 10 – 310",
+      "ne": "रु. १० – ३१०",
+      "new": "रु. १० – ३१०"
+    },
+    "nodes": [
+      {
+        "id": "ct-1",
+        "stepNumber": 1,
+        "category": "office",
+        "position": { "x": 260, "y": 20 },
+        "title": {
+          "en": "Ward Recommendation (Sifaris)",
+          "ne": "वडा कार्यालय सिफारिस (अनुसूची-१)",
+          "new": "वडा ज्याकुथि सिफारिस (अनुसूची-१)"
+        },
+        "shortHint": {
+          "en": "Schedule-1 form signed by Ward Chair",
+          "ne": "वडाध्यक्षको हस्ताक्षर र छाप",
+          "new": "वडाध्यक्षया ल्हाःचिं व छाप"
+        },
+        "description": {
+          "en": "Visit your permanent Ward Office to fill out the Citizenship Application Form (Schedule-1 / Anusuchi-1). The Ward Secretary verifies your birth record and the Ward Chair signs & stamps the official Sifaris.",
+          "ne": "आफ्नो स्थायी ठेगानाको वडा कार्यालयमा गई नागरिकता अनुसूची-१ फारम भर्नुहोस्। वडा सचिवले जन्म दर्ता जाँच गरेपछि वडाध्यक्षले सिफारिस प्रमाणित गर्नुहुन्छ।",
+          "new": "थःगु स्थायी ठेगानाया वडा ज्याकुथिइ वनाः नागरिकता अनुसूची-१ फारम जायादिसँ। वडा सचिवं जन्म दर्ता स्वयेधुंकाः वडाध्यक्षं सिफारिस प्रमाणित यानादी।"
+        },
+        "documents": [
+          {
+            "id": "ct-1-doc-1",
+            "label": {
+              "en": "Original Birth Registration Certificate (Janma Darta)",
+              "ne": "सक्कल जन्म दर्ता प्रमाणपत्र",
+              "new": "सक्कल जन्म दर्ता प्रमाणपत्र"
+            },
+            "required": true
+          },
+          {
+            "id": "ct-1-doc-2",
+            "label": {
+              "en": "Father's & Mother's Citizenship Certificates (Original + Copy)",
+              "ne": "बुबा र आमाको नागरिकता प्रमाणपत्र (सक्कल र प्रतिलिपि)",
+              "new": "अबु व मांया नागरिकता प्रमाणपत्र (सक्कल व प्रतिलिपि)"
+            },
+            "required": true
+          },
+          {
+            "id": "ct-1-doc-3",
+            "label": {
+              "en": "SEE / Academic Marksheet or Character Certificate",
+              "ne": "SEE / शैक्षिक योग्यताको प्रमाणपत्र वा चारित्रिक प्रमाणपत्र",
+              "new": "SEE / शैक्षिक प्रमाणपत्र वा चारित्रिक प्रमाणपत्र"
+            },
+            "required": false
+          },
+          {
+            "id": "ct-1-doc-4",
+            "label": {
+              "en": "3 recent auto-size passport photographs",
+              "ne": "हालसालै खिचेको ३ प्रति अटो साइज फोटो",
+              "new": "थौंकन्हय् कयातःगु ३ प्रति अटो साइज किपा"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 200,
+        "feeNote": {
+          "en": "Ward Sifaris fee varies by municipality (typically NPR 100–300)",
+          "ne": "स्थानीय तह अनुसार वडा सिफारिस दस्तुर (सामान्यतया रु. १००–३००)",
+          "new": "स्थानीय तहकथं वडा सिफारिस ध्यबा (सामान्यतया रु. १००–३००)"
+        },
+        "office": {
+          "en": "Local Municipality / Rural Municipality Ward Office",
+          "ne": "स्थानीय नगरपालिका / गाउँपालिका वडा कार्यालय",
+          "new": "स्थानीय नगरपालिका / गाउँपालिका वडा ज्याकुथि"
+        },
+        "estimatedTime": {
+          "en": "45–90 mins",
+          "ne": "४५–९० मिनेट",
+          "new": "४५–९० मिनेट"
+        },
+        "proTip": {
+          "en": "Ensure your name and DOB match identically across Birth Registration and SEE certificates before stamping Schedule-1.",
+          "ne": "अनुसूची-१ मा छाप लगाउनुअघि जन्म दर्ता र SEE प्रमाणपत्रमा नाम र जन्ममिति हुबहु मिलेको सुनिश्चित गर्नुहोस्।",
+          "new": "अनुसूची-१ य् छाप तयेन्ह्यः जन्म दर्ता व SEE प्रमाणपत्रय् नां व बुदिं हुबहु मिलेजूगु स्वयादिसँ।"
+        }
+      },
+      {
+        "id": "ct-2",
+        "stepNumber": 2,
+        "category": "payment",
+        "position": { "x": 260, "y": 205 },
+        "title": {
+          "en": "Attach NPR 10 Revenue Stamp",
+          "ne": "रु. १० को हुलाक टिकट टाँस्ने",
+          "new": "रु. १० या हुलाक टिकट तयेगु"
+        },
+        "shortHint": {
+          "en": "Hulak Ticket + File Assembly",
+          "ne": "हुलाक टिकट र कागजात फाइल मिलान",
+          "new": "हुलाक टिकट व भ्वं फाइल मिलेयायेगु"
+        },
+        "description": {
+          "en": "Buy an NPR 10 revenue postage stamp (Hulak Ticket) from the DAO premise stall, affix it to your Schedule-1 form, and organize originals plus photocopies in a clear folder.",
+          "ne": "जि.प्र.का. परिसरबाट रु. १० को हुलाक टिकट किनेर अनुसूची-१ फारममा टाँस्नुहोस् र सक्कल तथा प्रतिलिपि कागजात फाइलमा मिलाउनुहोस्।",
+          "new": "जि.प्र.का. परिसरं रु. १० या हुलाक टिकट न्यानाः अनुसूची-१ फारम्य् तयादिसँ अले सक्कल व फोटोकपी भ्वं फाइलय् मिलेयानादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "ct-2-doc-1",
+            "label": {
+              "en": "Signed & Stamped Ward Schedule-1 Form",
+              "ne": "वडाबाट प्रमाणित अनुसूची-१ फारम",
+              "new": "वडां प्रमाणित अनुसूची-१ फारम"
+            },
+            "required": true
+          },
+          {
+            "id": "ct-2-doc-2",
+            "label": {
+              "en": "NPR 10 Postage/Revenue Stamp (Hulak Ticket)",
+              "ne": "रु. १० को हुलाक टिकट",
+              "new": "रु. १० या हुलाक टिकट"
+            },
+            "required": true
+          },
+          {
+            "id": "ct-2-doc-3",
+            "label": {
+              "en": "Migration Certificate (Basaisarai) if moved districts",
+              "ne": "बसाइँसराइ दर्ता प्रमाणपत्र (जिल्ला फरक भएमा)",
+              "new": "बसाइँसराइ दर्ता प्रमाणपत्र (जिल्ला पाःसा)"
+            },
+            "required": false
+          }
+        ],
+        "feeNpr": 10,
+        "feeNote": {
+          "en": "NPR 10 government revenue stamp",
+          "ne": "रु. १० सरकारी हुलाक टिकट",
+          "new": "रु. १० सरकारी हुलाक टिकट"
+        },
+        "office": {
+          "en": "DAO Help Desk / Stamp Counter",
+          "ne": "जि.प्र.का. सहायता कक्ष / टिकट काउन्टर",
+          "new": "जि.प्र.का. ग्वाहालि कक्ष / टिकट काउन्टर"
+        },
+        "estimatedTime": {
+          "en": "10–15 mins",
+          "ne": "१०–१५ मिनेट",
+          "new": "१०–१५ मिनेट"
+        },
+        "proTip": {
+          "en": "Carry a black ballpoint pen and 2 extra passport photos just in case the officer requests an additional record copy.",
+          "ne": "कालो बलपेन र अतिरिक्त २ प्रति फोटो साथमै राख्नुहोस्।",
+          "new": "हाकुगु कलम व थप २ प्रति किपा नापं ज्वनाः झासँ।"
+        }
+      },
+      {
+        "id": "ct-3",
+        "stepNumber": 3,
+        "category": "office",
+        "position": { "x": 50, "y": 395 },
+        "title": {
+          "en": "DAO Registration & Token",
+          "ne": "जि.प्र.का. दर्ता र टोकन प्राप्त",
+          "new": "जि.प्र.का. दर्ता व टोकन कायेगु"
+        },
+        "shortHint": {
+          "en": "Document check & digital entry",
+          "ne": "कागजात रुजु र कम्प्युटर प्रविष्टि",
+          "new": "भ्वं जाँच व कम्प्युटर प्रविष्टि"
+        },
+        "description": {
+          "en": "Submit your file at the Citizenship Registration Counter at the DAO. Staff enter your details into the CIMS system and hand you a queue token.",
+          "ne": "जि.प्र.का. को नागरिकता दर्ता काउन्टरमा फाइल पेश गर्नुहोस्। कर्मचारीले CIMS प्रणालीमा विवरण प्रविष्ट गरी टोकन दिनेछन्।",
+          "new": "जि.प्र.का. या नागरिकता दर्ता काउन्टरय् फाइल बियादिसँ। कर्मचारीं CIMS प्रणालीइ विवरण दुथ्याकाः टोकन बी।"
+        },
+        "documents": [
+          {
+            "id": "ct-3-doc-1",
+            "label": {
+              "en": "Complete Ward-verified file with NPR 10 stamp",
+              "ne": "रु. १० टिकट टाँसिएको वडा प्रमाणित फाइल",
+              "new": "रु. १० टिकट दुगु वडा प्रमाणित फाइल"
+            },
+            "required": true
+          },
+          {
+            "id": "ct-3-doc-2",
+            "label": {
+              "en": "Parents' Marriage Registration (Bibaha Darta)",
+              "ne": "आमाबुबाको विवाह दर्ता प्रमाणपत्र",
+              "new": "मां-अबुया इहिपा दर्ता प्रमाणपत्र"
+            },
+            "required": false
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Free government service",
+          "ne": "नि:शुल्क सरकारी सेवा",
+          "new": "नि:शुल्क सरकारी सेवा"
+        },
+        "office": {
+          "en": "DAO Citizenship Desk — Counter 1–3",
+          "ne": "जि.प्र.का. नागरिकता फाँट — काउन्टर १–३",
+          "new": "जि.प्र.का. नागरिकता फाँट — काउन्टर १–३"
+        },
+        "estimatedTime": {
+          "en": "30–60 mins",
+          "ne": "३०–६० मिनेट",
+          "new": "३०–६० मिनेट"
+        },
+        "proTip": {
+          "en": "Double-check both the Nepali (Devanagari) and English transliteration on the printed CIMS draft before signing.",
+          "ne": "CIMS ड्राफ्टमा नेपाली र अङ्ग्रेजी दुवै हिज्जे ध्यानपूर्वक रुजु गर्नुहोस्।",
+          "new": "CIMS ड्राफ्टय् नेपाली व अङ्ग्रेजी निगुलिं हिज्जे बांलाक स्वयादिसँ।"
+        }
+      },
+      {
+        "id": "ct-4",
+        "stepNumber": 4,
+        "category": "decision",
+        "position": { "x": 470, "y": 395 },
+        "title": {
+          "en": "Kinship Confirmation (Sanakhat)",
+          "ne": "अभिभावक सनाखत",
+          "new": "अभिभावक सनाखत"
+        },
+        "shortHint": {
+          "en": "Parent/relative in-person sign-off",
+          "ne": "बुबा/आमा वा हकवाला स्वयं उपस्थित",
+          "new": "अबु/मां वा नातेदार थः हे उपस्थित"
+        },
+        "description": {
+          "en": "Your father, mother, or close blood relative (within 3 generations) must appear in person with their original Citizenship Certificate to sign and thumbprint the Sanakhat confirmation before the officer.",
+          "ne": "तपाईंको बुबा, आमा वा तीन पुस्ताभित्रको नजिकको नातेदार सक्कल नागरिकता सहित अधिकृतसमक्ष स्वयं उपस्थित भई सनाखतमा हस्ताक्षर र औंठाछाप गर्नुपर्छ।",
+          "new": "छिगु अबु, मां वा स्वंगू पुस्ता दुनेया नातेदार सक्कल नागरिकता ज्वनाः अधिकृत न्ह्यःने उपस्थित जुयाः सनाखतय् ल्हाःचिं व पतिंछाप तयेमाः।"
+        },
+        "documents": [
+          {
+            "id": "ct-4-doc-1",
+            "label": {
+              "en": "Accompanying Parent/Relative's Original Citizenship",
+              "ne": "सनाखत गर्ने अभिभावकको सक्कल नागरिकता",
+              "new": "सनाखत याइम्ह अभिभावकया सक्कल नागरिकता"
+            },
+            "required": true
+          },
+          {
+            "id": "ct-4-doc-2",
+            "label": {
+              "en": "Relationship Verification (Nata Pramanit) if non-parent",
+              "ne": "नाता प्रमाणित (आमाबुबा बाहेक अन्य भएमा)",
+              "new": "नाता प्रमाणित (मां-अबु बाहेक मेपिं जूसा)"
+            },
+            "required": false
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "No fee",
+          "ne": "शुल्क लाग्दैन",
+          "new": "शुल्क म्वाः"
+        },
+        "office": {
+          "en": "Assistant CDO / Administrative Officer Room",
+          "ne": "सहायक प्र.जि.अ. / प्रशासकीय अधिकृतको कक्ष",
+          "new": "सहायक प्र.जि.अ. / प्रशासकीय अधिकृतया क्वथा"
+        },
+        "estimatedTime": {
+          "en": "15–30 mins",
+          "ne": "१५–३० मिनेट",
+          "new": "१५–३० मिनेट"
+        },
+        "proTip": {
+          "en": "Bring your parent along from the very start of the DAO visit so you don't lose your queue spot.",
+          "ne": "सुरुदेखि नै अभिभावकलाई साथमै लैजानुहोस् ताकि पालो नगुमोस्।",
+          "new": "सुरुंनिसें हे अभिभावकयात नापं ब्वनाः झासँ।"
+        }
+      },
+      {
+        "id": "ct-5",
+        "stepNumber": 5,
+        "category": "pickup",
+        "position": { "x": 260, "y": 585 },
+        "title": {
+          "en": "Officer Signature & Card Collection",
+          "ne": "अधिकृत दस्तखत र नागरिकता प्राप्ति",
+          "new": "अधिकृत ल्हाःचिं व नागरिकता कायेगु"
+        },
+        "shortHint": {
+          "en": "Laminated card + National ID token",
+          "ne": "लेमिनेटेड कार्ड + राष्ट्रिय परिचयपत्र टोकन",
+          "new": "लेमिनेटेड कार्ड + राष्ट्रिय परिचयपत्र टोकन"
+        },
+        "description": {
+          "en": "After the Administrative Officer signs and embosses the official seal on your printed card, collect your laminated Citizenship Certificate. Most DAOs also let you enroll for your National ID (NIN) right away!",
+          "ne": "प्रशासकीय अधिकृतको दस्तखत र आधिकारिक छाप लागेपछि लेमिनेटेड नागरिकता प्रमाणपत्र बुझ्नुहोस्। धेरैजसो जि.प्र.का. मा सँगैको कक्षबाट तुरुन्तै राष्ट्रिय परिचयपत्र (NIN) दर्ता गर्न सकिन्छ।",
+          "new": "प्रशासकीय अधिकृतया ल्हाःचिं व छाप लायेधुंकाः लेमिनेटेड नागरिकता प्रमाणपत्र कायादिसँ। आपालं जि.प्र.का. य् नापंगु क्वथां याकनं हे राष्ट्रिय परिचयपत्र (NIN) दर्ता यायेफइ।"
+        },
+        "documents": [
+          {
+            "id": "ct-5-doc-1",
+            "label": {
+              "en": "DAO Queue Token Slip",
+              "ne": "जि.प्र.का. टोकन स्लिप",
+              "new": "जि.प्र.का. टोकन स्लिप"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Free issuance",
+          "ne": "नि:शुल्क वितरण",
+          "new": "नि:शुल्क वितरण"
+        },
+        "office": {
+          "en": "DAO Citizenship Distribution Window",
+          "ne": "जि.प्र.का. नागरिकता वितरण झ्याल",
+          "new": "जि.प्र.का. नागरिकता वितरण झ्याः"
+        },
+        "estimatedTime": {
+          "en": "20–45 mins",
+          "ne": "२०–४५ मिनेट",
+          "new": "२०–४५ मिनेट"
+        },
+        "proTip": {
+          "en": "Enroll for your National ID (Rastriya Parichayapatra) on the same day at the DAO NIN station — you'll need it for e-Passport and banking.",
+          "ne": "सोही दिन जि.प्र.का. को NIN कक्षमा राष्ट्रिय परिचयपत्रको बायोमेट्रिक दिनुहोस् — ई-राहदानी र बैंक खाताको लागि आवश्यक पर्छ।",
+          "new": "उगु हे न्हि जि.प्र.का. या NIN क्वथाय् राष्ट्रिय परिचयपत्रया बायोमेट्रिक बियादिसँ — ई-राहदानी व बैंक खाताया निंतिं माः।"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "ct-e1",
+        "source": "ct-1",
+        "target": "ct-2",
+        "label": { "en": "Sifaris Approved", "ne": "सिफारिस प्रमाणित", "new": "सिफारिस प्रमाणित" },
+        "variant": "primary"
+      },
+      {
+        "id": "ct-e2",
+        "source": "ct-2",
+        "target": "ct-3",
+        "label": { "en": "Submit at DAO", "ne": "जि.प्र.का. मा पेश", "new": "जि.प्र.का. य् पेश" },
+        "variant": "normal"
+      },
+      {
+        "id": "ct-e3",
+        "source": "ct-3",
+        "target": "ct-4",
+        "label": { "en": "CIMS Entry Done", "ne": "CIMS प्रविष्टि पूरा", "new": "CIMS प्रविष्टि क्वचाल" },
+        "variant": "primary",
+        "animated": true
+      },
+      {
+        "id": "ct-e4",
+        "source": "ct-2",
+        "target": "ct-4",
+        "label": { "en": "Parent Ready", "ne": "अभिभावक उपस्थित", "new": "अभिभावक उपस्थित" },
+        "variant": "normal"
+      },
+      {
+        "id": "ct-e5",
+        "source": "ct-4",
+        "target": "ct-5",
+        "label": { "en": "Officer Approved", "ne": "अधिकृत स्वीकृत", "new": "अधिकृत स्वीकृत" },
+        "variant": "primary"
+      }
+    ]
+  },
+  {
+    "id": "driving-license",
+    "code": "DOTM-DL",
+    "icon": "car",
+    "accent": "crimson",
+    "title": {
+      "en": "Driving License (DoTM)",
+      "ne": "सवारी चालक अनुमतिपत्र (यातायात)",
+      "new": "सवारी चालक अनुमतिपत्र (यातायात)"
+    },
+    "subtitle": {
+      "en": "Department of Transport Management (TMIS)",
+      "ne": "यातायात व्यवस्था विभाग / कार्यालय (TMIS)",
+      "new": "यातायात व्यवस्था विभाग / ज्याकुथि (TMIS)"
+    },
+    "summary": {
+      "en": "New Category A/K (Motorcycle/Scooter) or Category B (Car/Jeep) license workflow from online application to written exam, trial, and smart license.",
+      "ne": "नयाँ वर्ग A/K (मोटरसाइकल/स्कुटर) वा B (कार/जिप) सवारी चालक अनुमतिपत्रको अनलाइन फारमदेखि लिखित, ट्रायल र स्मार्ट कार्डसम्मको प्रक्रिया।",
+      "new": "न्हूगु वर्ग A/K (मोटरसाइकल/स्कुटर) वा B (कार/जिप) लाइसेन्सया अनलाइन फारमनिसें लिखित, ट्रायल व स्मार्ट कार्डतकया प्रक्रिया।"
+    },
+    "totalEstimatedTime": {
+      "en": "7–14 days (to QR Slip)",
+      "ne": "७–१४ दिन (अस्थायी QR रसिदसम्म)",
+      "new": "७–१४ न्हु (अस्थायी QR रसिदतक)"
+    },
+    "feeRange": {
+      "en": "NPR 2,000 – 2,500",
+      "ne": "रु. २,००० – २,५००",
+      "new": "रु. २,००० – २,५००"
+    },
+    "nodes": [
+      {
+        "id": "dl-1",
+        "stepNumber": 1,
+        "category": "online",
+        "position": { "x": 260, "y": 20 },
+        "title": {
+          "en": "Online TMIS Application",
+          "ne": "अनलाइन TMIS आवेदन फारम",
+          "new": "अनलाइन TMIS आवेदन फारम"
+        },
+        "shortHint": {
+          "en": "applydlnew.dotm.gov.np",
+          "ne": "applydlnew.dotm.gov.np",
+          "new": "applydlnew.dotm.gov.np"
+        },
+        "description": {
+          "en": "Register with your mobile OTP on the DoTM online portal, enter Citizenship details, select vehicle category (A/K/B) and preferred Transport Office, book a visit date, and print the reference sheet.",
+          "ne": "यातायात व्यवस्था विभागको अनलाइन पोर्टलमा मोबाइल OTP बाट दर्ता गर्नुहोस्, नागरिकता विवरण र वर्ग (A/K/B) छानी कार्यालय भेट मिति बुक गरेर फारम प्रिन्ट गर्नुहोस्।",
+          "new": "यातायात व्यवस्था विभागया अनलाइन पोर्टलय् मोबाइल OTP पाखें दर्ता यानादिसँ, नागरिकता विवरण व वर्ग (A/K/B) ल्ययाः ज्याकुथि वनेगु न्हि बुक यानाः फारम प्रिन्ट यानादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "dl-1-doc-1",
+            "label": {
+              "en": "Original Citizenship Certificate details",
+              "ne": "सक्कल नागरिकता प्रमाणपत्रको विवरण",
+              "new": "सक्कल नागरिकता प्रमाणपत्रया विवरण"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-1-doc-2",
+            "label": {
+              "en": "Blood Group Report (from any lab/Red Cross)",
+              "ne": "रक्त समूह (Blood Group) कार्ड / रिपोर्ट",
+              "new": "हि पुचः (Blood Group) कार्ड / रिपोर्ट"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-1-doc-3",
+            "label": {
+              "en": "Printed Online Application & Visit Date Slip",
+              "ne": "प्रिन्ट गरिएको अनलाइन आवेदन र भेट मिति स्लिप",
+              "new": "प्रिन्ट यानातःगु अनलाइन आवेदन व वनेगु न्हि स्लिप"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Free online booking",
+          "ne": "अनलाइन बुकिङ नि:शुल्क",
+          "new": "अनलाइन बुकिङ नि:शुल्क"
+        },
+        "office": {
+          "en": "DoTM Online Portal (applydlnew.dotm.gov.np)",
+          "ne": "यातायात अनलाइन पोर्टल (applydlnew.dotm.gov.np)",
+          "new": "यातायात अनलाइन पोर्टल (applydlnew.dotm.gov.np)"
+        },
+        "estimatedTime": {
+          "en": "15 mins",
+          "ne": "१५ मिनेट",
+          "new": "१५ मिनेट"
+        },
+        "proTip": {
+          "en": "Use the SIM registered under your own Citizenship so you can later link the digital license directly inside Nagarik App.",
+          "ne": "आफ्नै नाममा दर्ता भएको सिम प्रयोग गर्नुहोस् जसले पछि नागरिक एपमा डिजिटल लाइसेन्स लिंक गर्न सजिलो हुन्छ।",
+          "new": "थःगु हे नामय् दर्ता जूगु सिम छ्यलादिसँ, लिपा नागरिक एपय् डिजिटल लाइसेन्स स्वायेत अःपुइ।"
+        }
+      },
+      {
+        "id": "dl-2",
+        "stepNumber": 2,
+        "category": "office",
+        "position": { "x": 260, "y": 205 },
+        "title": {
+          "en": "Biometrics, Medical & NPR 500 Fee",
+          "ne": "बायोमेट्रिक, स्वास्थ्य परीक्षण र रु. ५०० शुल्क",
+          "new": "बायोमेट्रिक, उसाँय् जाँच व रु. ५०० शुल्क"
+        },
+        "shortHint": {
+          "en": "Eye test + Application revenue",
+          "ne": "आँखा जाँच + परीक्षा राजस्व",
+          "new": "मिखा जाँच + परीक्षा राजस्व"
+        },
+        "description": {
+          "en": "Visit the Transport Office on your booked date for document verification, live photo/fingerprint biometrics, an on-site vision medical test, and NPR 500 exam fee payment.",
+          "ne": "तोकिएको मितिमा यातायात कार्यालयमा गई कागजात रुजु, बायोमेट्रिक फोटो/औंठाछाप, आँखा/रङ पहिचान स्वास्थ्य परीक्षण र रु. ५०० परीक्षा दस्तुर बुझाउनुहोस्।",
+          "new": "क्वःछिनातःगु न्हि यातायात ज्याकुथिइ वनाः भ्वं जाँच, बायोमेट्रिक किपा/पतिंछाप, मिखा जाँच व रु. ५०० परीक्षा दस्तुर पुलादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "dl-2-doc-1",
+            "label": {
+              "en": "Printed Online Application Form",
+              "ne": "प्रिन्ट गरिएको अनलाइन आवेदन फारम",
+              "new": "प्रिन्ट यानातःगु अनलाइन आवेदन फारम"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-2-doc-2",
+            "label": {
+              "en": "Original Citizenship + 1 Photocopy",
+              "ne": "सक्कल नागरिकता र १ प्रति फोटोकपी",
+              "new": "सक्कल नागरिकता व १ प्रति फोटोकपी"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-2-doc-3",
+            "label": {
+              "en": "Blood Group Card (or get tested at office clinic)",
+              "ne": "ब्लड ग्रुप कार्ड (वा कार्यालयकै क्लिनिकमा जाँच)",
+              "new": "ब्लड ग्रुप कार्ड (वा ज्याकुथिया हे क्लिनिकय् जाँच)"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-2-doc-4",
+            "label": {
+              "en": "NPR 10 Revenue Stamp (Hulak Ticket)",
+              "ne": "रु. १० को हुलाक टिकट",
+              "new": "रु. १० या हुलाक टिकट"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 560,
+        "feeNote": {
+          "en": "NPR 500 exam fee + ~NPR 50 medical + NPR 10 stamp",
+          "ne": "रु. ५०० आवेदन दस्तुर + ~रु. ५० स्वास्थ्य जाँच + रु. १० टिकट",
+          "new": "रु. ५०० आवेदन दस्तुर + ~रु. ५० उसाँय् जाँच + रु. १० टिकट"
+        },
+        "office": {
+          "en": "Transport Management Office (Ekantakuna / Radhe Radhe / Thulobharyang / Chabahil)",
+          "ne": "यातायात व्यवस्था कार्यालय (एकान्तकुना / राधेराधे / ठूलोभर्‍याङ / चाबहिल)",
+          "new": "यातायात व्यवस्था ज्याकुथि (एकान्तकुना / राधेराधे / ठूलोभर्‍याङ / चाबहिल)"
+        },
+        "estimatedTime": {
+          "en": "1.5–2.5 hours",
+          "ne": "१.५–२.५ घण्टा",
+          "new": "१.५–२.५ घौ"
+        },
+        "proTip": {
+          "en": "Keep the pink/white revenue receipt safely — it serves as your admit card for both Likhit and Trial.",
+          "ne": "राजस्व रसिद सुरक्षित राख्नुहोस् — यही रसिद लिखित र ट्रायल दुवैको प्रवेशपत्र हो।",
+          "new": "राजस्व रसिद सुरक्षित तयादिसँ — थ्व हे रसिद लिखित व ट्रायल निगुलिंया प्रवेशपत्र खः।"
+        }
+      },
+      {
+        "id": "dl-3",
+        "stepNumber": 3,
+        "category": "exam",
+        "position": { "x": 50, "y": 395 },
+        "title": {
+          "en": "Written Exam (Likhit)",
+          "ne": "लिखित परीक्षा (Likhit)",
+          "new": "लिखित परीक्षा (Likhit)"
+        },
+        "shortHint": {
+          "en": "25 MCQs • Score 80+ to pass",
+          "ne": "२५ प्रश्न • पास हुन ८०+ अङ्क",
+          "new": "२५ न्ह्यसः • पास जुइत ८०+ ल्याः"
+        },
+        "description": {
+          "en": "Sit for the 30-minute written test covering Nepali traffic signs, road rules, and vehicle safety. 25 multiple-choice questions; score at least 80/100 (20 correct) to pass.",
+          "ne": "ट्राफिक चिन्ह, सवारी नियम र सुरक्षा सम्बन्धी ३० मिनेटको लिखित परीक्षा दिनुहोस्। २५ वटा बहुवैकल्पिक प्रश्नमध्ये कम्तीमा २० वटा (८० अङ्क) मिलाएमा उत्तीर्ण भइन्छ।",
+          "new": "ट्राफिक चिं, सवारी नियम व सुरक्षा सम्बन्धी ३० मिनेटया लिखित परीक्षा बियादिसँ। २५ न्ह्यसः मध्ये २० गू (८० ल्याः) मिलेयाःसा पास जुइ।"
+        },
+        "documents": [
+          {
+            "id": "dl-3-doc-1",
+            "label": {
+              "en": "Original Citizenship Certificate",
+              "ne": "सक्कल नागरिकता प्रमाणपत्र",
+              "new": "सक्कल नागरिकता प्रमाणपत्र"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-3-doc-2",
+            "label": {
+              "en": "Stamped NPR 500 Exam Revenue Receipt",
+              "ne": "छाप लागेको रु. ५०० राजस्व रसिद",
+              "new": "छाप दुगु रु. ५०० राजस्व रसिद"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Covered by NPR 500 exam fee",
+          "ne": "रु. ५०० दस्तुरमै समावेश",
+          "new": "रु. ५०० दस्तुरय् हे दुथ्याः"
+        },
+        "office": {
+          "en": "Designated Exam Hall (printed on your receipt)",
+          "ne": "तोकिएको परीक्षा हल (रसिदमा उल्लेखित)",
+          "new": "क्वःछिनातःगु परीक्षा हल (रसिदय् च्वयातःगु)"
+        },
+        "estimatedTime": {
+          "en": "45 mins (results same evening)",
+          "ne": "४५ मिनेट (नतिजा सोही साँझ)",
+          "new": "४५ मिनेट (लिच्वः उगु हे बहनी)"
+        },
+        "proTip": {
+          "en": "All questions come strictly from the official 500-question DoTM question bank PDF. Passing Likhit remains valid for 18 months (3 trial attempts).",
+          "ne": "सबै प्रश्न विभागको आधिकारिक ५०० प्रश्नको संगालोबाटै आउँछन्। लिखित पास भएपछि १८ महिनाभित्र ३ पटक ट्रायल दिन पाइन्छ।",
+          "new": "फुक्क न्ह्यसः विभागया आधिकारिक ५०० न्ह्यसः पुचलं हे वइ। लिखित पास जूसा १८ ला दुने ३ क्वः ट्रायल बी दइ।"
+        }
+      },
+      {
+        "id": "dl-4",
+        "stepNumber": 4,
+        "category": "exam",
+        "position": { "x": 470, "y": 395 },
+        "title": {
+          "en": "Practical Trial Test",
+          "ne": "प्रयोगात्मक परीक्षा (ट्रायल)",
+          "new": "प्रयोगात्मक परीक्षा (ट्रायल)"
+        },
+        "shortHint": {
+          "en": "70-point grading system",
+          "ne": "७० अङ्क पास प्रणाली",
+          "new": "७० ल्याः पास प्रणाली"
+        },
+        "description": {
+          "en": "Complete the practical driving course: Figure-8, Narrow Plank, U-turn, Traffic Lights, Speed Breakers, and Uphill Stop-and-Go. Score 70+ out of 100 under Nepal's 70-mark system to pass.",
+          "ne": "अङ्ग्रेजी ८ (Figure-8), साँघुरो फल्याक, यु-टर्न, ट्राफिक लाइट, स्पिड ब्रेकर र उकालो-ओरालो चरण पूरा गर्नुहोस्। ७० अङ्क प्रणाली अनुसार १०० मा ७०+ ल्याएमा उत्तीर्ण भइन्छ।",
+          "new": "अङ्ग्रेजी ८ (Figure-8), चिब्याःगु फल्याक, यु-टर्न, ट्राफिक लाइट व थहां-क्वहां पलाः पूवंकादिसँ। ७० ल्याः प्रणालीकथं १०० य् ७०+ हःसा पास जुइ।"
+        },
+        "documents": [
+          {
+            "id": "dl-4-doc-1",
+            "label": {
+              "en": "Original Citizenship + Likhit Pass Receipt",
+              "ne": "सक्कल नागरिकता र लिखित पास रसिद",
+              "new": "सक्कल नागरिकता व लिखित पास रसिद"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-4-doc-2",
+            "label": {
+              "en": "Cash (~NPR 100–250) for official trial vehicle rental",
+              "ne": "ट्रायल सवारी भाडा (~रु. १००–२५० नगद)",
+              "new": "ट्रायल सवारी भाडा (~रु. १००–२५० नगद)"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 150,
+        "feeNote": {
+          "en": "~NPR 100–250 vehicle rent at trial center (Retrial fee: NPR 500 if failed)",
+          "ne": "ट्रायल सेन्टरमा सवारी भाडा ~रु. १००–२५० (रिट्रायल भए रु. ५००)",
+          "new": "ट्रायल सेन्टरय् सवारी भाडा ~रु. १००–२५० (रिट्रायल जूसा रु. ५००)"
+        },
+        "office": {
+          "en": "Assigned Trial Center (e.g., Suzuki Driving / Gurjudhara / Radhe Radhe)",
+          "ne": "तोकिएको ट्रायल सेन्टर (गुर्जुधारा / राधेराधे / सुजुकी आदि)",
+          "new": "क्वःछिनातःगु ट्रायल सेन्टर (गुर्जुधारा / राधेराधे / सुजुकी आदि)"
+        },
+        "estimatedTime": {
+          "en": "1–2 hours (queue + 5 min ride)",
+          "ne": "१–२ घण्टा (पालो + ५ मिनेट ट्रायल)",
+          "new": "१–२ घौ (पालो + ५ मिनेट ट्रायल)"
+        },
+        "proTip": {
+          "en": "Don't forget your helmet strap, side-light indicator on U-turn, and stopping cleanly before the yellow line on Ukalo!",
+          "ne": "हेल्मेटको फिता बाँध्न, यु-टर्नमा साइड लाइट बाल्न र उकालोमा पहेँलो रेखाअघि रोक्न नबिर्सनुहोस्!",
+          "new": "हेल्मेटया फिता चिनेत, यु-टर्नय् साइड लाइट च्याकेत व थहांवनेथाय् म्हासुगु ध्वः न्ह्यःने दिके मलोमंकादिसँ!"
+        }
+      },
+      {
+        "id": "dl-5",
+        "stepNumber": 5,
+        "category": "payment",
+        "position": { "x": 260, "y": 585 },
+        "title": {
+          "en": "License Fee Payment (7–10 Days Later)",
+          "ne": "राजस्व भुक्तानी (ट्रायल पास भएको ७–१० दिनपछि)",
+          "new": "राजस्व पुलेगु (ट्रायल पास जूगु ७–१० न्हु लिपा)"
+        },
+        "shortHint": {
+          "en": "NPR 1,500 (A/K) • NPR 2,000 (B)",
+          "ne": "रु. १,५०० (A/K) • रु. २,००० (B)",
+          "new": "रु. १,५०० (A/K) • रु. २,००० (B)"
+        },
+        "description": {
+          "en": "Wait 7–10 working days after passing your trial for the traffic police result to sync into TMIS. Then pay the 5-year license fee (NPR 1,500 for Bike/Scooter or NPR 2,000 for Car).",
+          "ne": "ट्रायल पास भएको ७–१० कार्यदिनपछि ट्राफिक प्रहरीको नतिजा TMIS मा अपडेट हुन्छ। त्यसपछि ५ वर्षे लाइसेन्स राजस्व (मोटरसाइकल रु. १,५०० वा कार रु. २,०००) बुझाउनुहोस्।",
+          "new": "ट्रायल पास जूगु ७–१० ज्याया न्हु लिपा ट्राफिक प्रहरीया लिच्वः TMIS य् अपडेट जुइ। व धुंकाः ५ दँया लाइसेन्स राजस्व (मोटरसाइकल रु. १,५०० वा कार रु. २,०००) पुलादिसँ।"
+        },
+        "documents": [
+          {
+            "id": "dl-5-doc-1",
+            "label": {
+              "en": "Original Citizenship + Trial Pass Receipt",
+              "ne": "सक्कल नागरिकता र ट्रायल पास रसिद",
+              "new": "सक्कल नागरिकता व ट्रायल पास रसिद"
+            },
+            "required": true
+          }
+        ],
+        "feeNpr": 1500,
+        "feeNote": {
+          "en": "NPR 1,500 (Cat A/K) or NPR 2,000 (Cat B)",
+          "ne": "रु. १,५०० (वर्ग A/K) वा रु. २,००० (वर्ग B)",
+          "new": "रु. १,५०० (वर्ग A/K) वा रु. २,००० (वर्ग B)"
+        },
+        "office": {
+          "en": "Transport Office Revenue Counter / Nagarik App",
+          "ne": "यातायात कार्यालय राजस्व काउन्टर / नागरिक एप",
+          "new": "यातायात ज्याकुथि राजस्व काउन्टर / नागरिक एप"
+        },
+        "estimatedTime": {
+          "en": "30–60 mins",
+          "ne": "३०–६० मिनेट",
+          "new": "३०–६० मिनेट"
+        },
+        "proTip": {
+          "en": "Always check the online status by Applicant ID before heading to the office so your trip isn't wasted.",
+          "ne": "कार्यालय जानुअघि नै अनलाइनमा आफ्नो Applicant ID बाट ट्रायल नतिजा अपडेट भए/नभएको हेर्नुहोस्।",
+          "new": "ज्याकुथि वनेन्ह्यः हे अनलाइनय् थःगु Applicant ID पाखें ट्रायल लिच्वः अपडेट जूगु-मजूगु स्वयादिसँ।"
+        }
+      },
+      {
+        "id": "dl-6",
+        "stepNumber": 6,
+        "category": "pickup",
+        "position": { "x": 260, "y": 775 },
+        "title": {
+          "en": "Temporary QR Slip & Nagarik App Link",
+          "ne": "अस्थायी QR रसिद र नागरिक एप लिंक",
+          "new": "अस्थायी QR रसिद व नागरिक एप स्वायेगु"
+        },
+        "shortHint": {
+          "en": "Legally valid nationwide immediately",
+          "ne": "देशभर तुरुन्तै कानुनी रूपमा मान्य",
+          "new": "देय्न्यंकं याकनं हे कानुनी मान्यता"
+        },
+        "description": {
+          "en": "Receive your laminated Temporary License Slip (with QR code) immediately after payment, and link your license number inside Nagarik App to display your official Digital Driving License during traffic checks.",
+          "ne": "राजस्व बुझाएलगत्तै QR कोड सहितको अस्थायी लाइसेन्स प्राप्त हुन्छ। स्मार्ट कार्ड नआउन्जेल नागरिक एपमा डिजिटल लाइसेन्स लिंक गरी ट्राफिक जाँचमा कानुनी रूपमा देखाउन सकिन्छ।",
+          "new": "राजस्व पुलेवं हे QR कोड दुगु अस्थायी लाइसेन्स दइ। स्मार्ट कार्ड मवःतले नागरिक एपय् डिजिटल लाइसेन्स स्वानाः ट्राफिक जाँचय् क्यनेफइ।"
+        },
+        "documents": [
+          {
+            "id": "dl-6-doc-1",
+            "label": {
+              "en": "NPR 1,500 / 2,000 Paid Revenue Receipt",
+              "ne": "रु. १,५०० / २,००० बुझाएको राजस्व रसिद",
+              "new": "रु. १,५०० / २,००० पुलातःगु राजस्व रसिद"
+            },
+            "required": true
+          },
+          {
+            "id": "dl-6-doc-2",
+            "label": {
+              "en": "Nagarik App installed with verified Citizenship",
+              "ne": "नागरिकता प्रमाणित गरिएको नागरिक एप",
+              "new": "नागरिकता प्रमाणित जूगु नागरिक एप"
+            },
+            "required": false
+          }
+        ],
+        "feeNpr": 0,
+        "feeNote": {
+          "en": "Included in license fee",
+          "ne": "लाइसेन्स दस्तुरमै समावेश",
+          "new": "लाइसेन्स दस्तुरय् हे दुथ्याः"
+        },
+        "office": {
+          "en": "Transport Office Distribution Desk & Nagarik App",
+          "ne": "यातायात वितरण काउन्टर र नागरिक एप",
+          "new": "यातायात वितरण काउन्टर व नागरिक एप"
+        },
+        "estimatedTime": {
+          "en": "15 mins",
+          "ne": "१५ मिनेट",
+          "new": "१५ मिनेट"
+        },
+        "proTip": {
+          "en": "Traffic Police across Nepal officially accept the QR code inside Nagarik App even without carrying the physical smart card.",
+          "ne": "ट्राफिक प्रहरीले भौतिक स्मार्ट कार्ड नभए पनि नागरिक एपको आधिकारिक QR लाइसेन्स स्वीकार गर्दछन्।",
+          "new": "ट्राफिक प्रहरीं भौतिक स्मार्ट कार्ड मदुसां नागरिक एपया आधिकारिक QR लाइसेन्स स्वीकार याइ।"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "dl-e1",
+        "source": "dl-1",
+        "target": "dl-2",
+        "label": { "en": "Booked Date", "ne": "तोकिएको मिति", "new": "क्वःछिनातःगु न्हि" },
+        "variant": "primary"
+      },
+      {
+        "id": "dl-e2",
+        "source": "dl-2",
+        "target": "dl-3",
+        "label": { "en": "Admit Card Issued", "ne": "प्रवेशपत्र प्राप्त", "new": "प्रवेशपत्र दत" },
+        "variant": "primary"
+      },
+      {
+        "id": "dl-e3",
+        "source": "dl-3",
+        "target": "dl-4",
+        "label": { "en": "Score ≥ 80", "ne": "८०+ अङ्क पास", "new": "८०+ ल्याः पास" },
+        "variant": "primary",
+        "animated": true
+      },
+      {
+        "id": "dl-e4",
+        "source": "dl-4",
+        "target": "dl-5",
+        "label": { "en": "Score ≥ 70", "ne": "७०+ अङ्क पास", "new": "७०+ ल्याः पास" },
+        "variant": "primary"
+      },
+      {
+        "id": "dl-e5",
+        "source": "dl-5",
+        "target": "dl-6",
+        "label": { "en": "Fee Cleared", "ne": "राजस्व क्लियर", "new": "राजस्व क्लियर" },
+        "variant": "primary"
+      }
+    ]
+  }
+]

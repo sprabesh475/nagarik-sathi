@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #FAF8F5;
+  }
+
+  body {
+    background-color: #FAF8F5;
+    background-image:
+      radial-gradient(at 8% 0%, rgba(200, 16, 46, 0.06) 0px, transparent 42%),
+      radial-gradient(at 92% 4%, rgba(15, 43, 91, 0.07) 0px, transparent 45%),
+      radial-gradient(at 50% 100%, rgba(217, 119, 6, 0.05) 0px, transparent 45%);
+    background-attachment: fixed;
+  }
+
+  /* Improve Devanagari diacritic vertical breathing room for Nepali & Nepal Bhasa */
+  html[lang='ne'] body,
+  html[lang='new'] body {
+    line-height: 1.66;
+  }
+}
+
+/* React Flow polish & animated glowing tracks */
+.react-flow__node {
+  cursor: pointer;
+}
+
+.react-flow__controls-button {
+  border-bottom: 1px solid #e7dfd3 !important;
+  color: #0f2b5b !important;
+}
+
+.react-flow__controls-button:hover {
+  background-color: #eef3fb !important;
+  color: #c8102e !important;
+}
+
+.react-flow__edge-textwrapper {
+  pointer-events: none;
+}
+
+.react-flow__edge.urgent-glow .react-flow__edge-path {
+  filter: drop-shadow(0 0 5px rgba(200, 16, 46, 0.42));
+}
+
+.react-flow__edge.primary-glow .react-flow__edge-path {
+  filter: drop-shadow(0 0 4px rgba(15, 43, 91, 0.28));
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 160ms ease-out;
+}
